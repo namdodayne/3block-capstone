@@ -1,0 +1,918 @@
+[{
+        "url": "http://88vin.link/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "88Vin - Cổng Game Quốc Tế",
+        "categories": [
+            "elevated exposure",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://8bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://8bongda.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.28",
+            "unrated": "9.72"
+        },
+        "detail": {},
+        "title": "Bóng Đá 8: tin bong da 24h| truc tiep bong da, Link sopcast | ty so",
+        "categories": [],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://977gd0.cn/",
+        "level": "high",
+        "result": {
+            "clean": "82.80",
+            "unrated": "9.68",
+            "phishing": "5.38",
+            "malicious": "2.15"
+        },
+        "detail": {
+            "Sophos": "phishing",
+            "CRDF": "malicious",
+            "Fortinet": "phishing",
+            "Google Safebrowsing": "phishing",
+            "Webroot": "malicious",
+            "Forcepoint ThreatSeeker": "phishing",
+            "ESET": "phishing"
+        },
+        "categories": [
+            "phishing and other frauds",
+            "phishing and fraud",
+            "Phishing and Other Frauds"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://9bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://a567.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aa567.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aa88.in/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "aa88.in - aa88 Resources and Information.",
+        "categories": [
+            "educational institutions"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://abclike.xyz/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "8.60",
+            "malicious": "3.23",
+            "phishing": "2.15",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "CRDF": "malicious",
+            "alphaMountain.ai": "phishing",
+            "Emsisoft": "phishing",
+            "Webroot": "malicious",
+            "Netcraft": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "404 Not Found",
+        "categories": [
+            "elevated exposure",
+            "Phishing and Other Frauds",
+            "Malicious, Phishing"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://acb-online.co/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://acb-online-center.com/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "title": "acb-online-center.com | 523: Origin is unreachable",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://acb-vn.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://acb-vn.org/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "title": "没有找到站点",
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://acclienminh24h.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "Shop Liên Minh 24h - BÁN ACC LIÊN MINH HUYỀN THOẠI GIÁ RẺ- UY TÍN - GIAO DỊCH NHANH GỌN - CHẤT LƯỢNG",
+        "categories": [
+            "society and lifestyles"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://accmienphi.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "Share ACC CF | ACC CF Miễn Phí , Chia sẻ ACC CF Free - Chia sẻ Acc CF Miễn Phí | Shop Acc Đột Kích Giá Rẻ",
+        "categories": [
+            "shopping",
+            "parked"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://accngon123.com/",
+        "level": "none",
+        "result": {
+            "clean": "87.14",
+            "unrated": "12.86"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://ace88.club/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "ACE88.CLUB",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://acxfx.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "ACX - Global Online Forex & CFD Trading Broker",
+        "categories": [
+            "real estate"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://adafv.gq/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "2.15",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "Webroot": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "adafv.gq",
+        "categories": [
+            "elevated exposure",
+            "unknown",
+            "Phishing and Other Frauds"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://adminaccess.us/",
+        "level": "none",
+        "result": {
+            "clean": "89.77",
+            "unrated": "10.23"
+        },
+        "detail": {},
+        "title": "Thank you Vo Huu Nhan. We are grateful to you!",
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://agri2021.co/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Webroot": "malicious"
+        },
+        "categories": [
+            "Phishing and Other Frauds"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://agribank.info/",
+        "level": "none",
+        "result": {
+            "clean": "89.55",
+            "unrated": "10.45"
+        },
+        "detail": {},
+        "categories": [
+            "uncategorized"
+        ],
+        "Definition": "Gia mao lua dao"
+    },
+    {
+        "url": "http://agribanking.com.vn/",
+        "level": "high",
+        "result": {
+            "clean": "84.52",
+            "phishing": "3.57",
+            "unrated": "10.71",
+            "malicious": "1.19"
+        },
+        "detail": {
+            "Lionic": "phishing",
+            "CyRadar": "malicious",
+            "Avira": "phishing",
+            "Fortinet": "phishing"
+        },
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://agribanks.link/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "9.68",
+            "malicious": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Webroot": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "categories": [
+            "Phishing and Other Frauds",
+            "elevated exposure"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://agribanks.space/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://agribanks3.asia/",
+        "level": "medium",
+        "result": {
+            "clean": "87.10",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "Webroot": "malicious"
+        },
+        "categories": [
+            "financial data and services",
+            "Phishing and Other Frauds",
+            "Phishing"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://aimarketing.top/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "Ai Marketing - Cộng đồng robot tự động quảng cáo hoàn tiền",
+        "categories": [
+            "Business/Economy"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aiqian88.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "金百博娱乐-官方网站",
+        "categories": [
+            "web infrastructure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://alincoas.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "iPage",
+        "categories": [
+            "business and economy"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://allibabavn.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://allibabavn.company/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "Website thương mại điện tử tiếp thị liên kết số 1 Việt Nam",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://allow-to-continue.com/",
+        "level": "low",
+        "result": {
+            "clean": "85.39",
+            "unrated": "13.48",
+            "malicious": "1.12"
+        },
+        "detail": {
+            "Bfore.Ai PreCrime": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://amazonbao.com/",
+        "level": "none",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "title": "Amazon",
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://anovideo.xyz/",
+        "level": "medium",
+        "result": {
+            "clean": "86.02",
+            "unrated": "9.68",
+            "malicious": "1.08",
+            "phishing": "1.08",
+            "suspicious": "2.15"
+        },
+        "detail": {
+            "CRDF": "malicious",
+            "Kaspersky": "phishing",
+            "Forcepoint ThreatSeeker": "suspicious",
+            "ESET": "suspicious"
+        },
+        "title": "anovideo.xyz",
+        "categories": [
+            "not recommended site",
+            "elevated exposure",
+            "Ads/Analytics, Marketing/Merchandising",
+            "misc"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://ants.land/",
+        "level": "none",
+        "result": {
+            "clean": "90.59",
+            "unrated": "9.41"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://approvince.com/",
+        "level": "none",
+        "result": {
+            "clean": "87.32",
+            "unrated": "12.68"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://aribank.info/",
+        "level": "high",
+        "result": {
+            "clean": "83.13",
+            "phishing": "4.82",
+            "unrated": "8.43",
+            "malicious": "2.41",
+            "malware": "1.20"
+        },
+        "detail": {
+            "Lionic": "phishing",
+            "CyRadar": "malicious",
+            "Emsisoft": "phishing",
+            "Avira": "phishing",
+            "Sophos": "malware",
+            "Netcraft": "malicious",
+            "Fortinet": "phishing"
+        },
+        "title": "Chương trình lì xì đầu năm. Agribank tặng 300.000đ dành riềng cho khách hàng đang sử dụng ứng dụng Agribank E-Mobile Banking",
+        "categories": [
+            "newly registered websites",
+            "malware repository, spyware and malware"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://arphanpyer.com/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "9.68",
+            "malicious": "4.30",
+            "malware": "1.08"
+        },
+        "detail": {
+            "CRDF": "malicious",
+            "Fortinet": "malware",
+            "alphaMountain.ai": "malicious",
+            "Lionic": "malicious",
+            "Forcepoint ThreatSeeker": "malicious"
+        },
+        "title": "Notification",
+        "categories": [
+            "malicious web sites",
+            "Malicious",
+            "webmail"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aschumsseafoodab.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "Norwegian Wholesale Fresh Fish & Seafood Exporters | Aschums Seafood Ab",
+        "categories": [
+            "business and economy"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://ath.cx/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "Domain Name System (DNS) | Oracle",
+        "categories": [
+            "dynamic dns",
+            "information technology"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://auto-bot.me/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "9.68",
+            "phishing": "2.15",
+            "malicious": "2.15",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Comodo Valkyrie Verdict": "phishing",
+            "CRDF": "malicious",
+            "alphaMountain.ai": "suspicious",
+            "Webroot": "malicious",
+            "Kaspersky": "phishing"
+        },
+        "title": "Hack like, tăng like, hack sub, tăng theo giõi, miễn phí mới nhất 2022",
+        "categories": [
+            "vehicles",
+            "Phishing and Other Frauds",
+            "media sharing",
+            "Information Technology, Suspicious"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autofb68.club/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autolike.com.vn/",
+        "level": "none",
+        "result": {
+            "clean": "87.64",
+            "unrated": "12.36"
+        },
+        "detail": {},
+        "title": "Hack Like, Tăng Auto Like Facebook, Buff Sub Follow MIỄN PHÍ 2020",
+        "categories": [
+            "hacking",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autolols.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "Access denied | autolols.com used Cloudflare to restrict access",
+        "categories": [
+            "Business/Economy"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://awemxw.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "awemxw.com",
+        "categories": [
+            "newly registered websites",
+            "computersandsoftware"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://b29qc.win/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "categories": [
+            "hosted business applications",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b29tet.me/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "b29tet.me | 522: Connection timed out",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b34.win/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "Phê.club",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b52.win/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "B52 - Game Đánh Bài Đổi Thưởng BOM TẤN Uy Tín Nhất",
+        "categories": [
+            "games"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b52game.online/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "Game Bom Tấn",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b52hay.cc/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Forcepoint ThreatSeeker": "malicious"
+        },
+        "title": "B52 club – App Game Bài Đổi Thưởng online #1 - b52 game bài",
+        "categories": [
+            "suspicious content"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b52hay.club/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "Download | WordPress.org",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b567.live/",
+        "level": "high",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "malware": "1.08"
+        },
+        "detail": {
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b86.club/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "Soi Cầu 247 - Rồng Bạch Kim - Nuôi lô khung - Soi cầu XSMB - Nuôi lô miễn phí",
+        "categories": [
+            "sex"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bacgaushop.tk/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "bacgaushop.tk",
+        "categories": [
+            "elevated exposure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://baiduthi02.work/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "9.68",
+            "phishing": "2.15",
+            "malicious": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Comodo Valkyrie Verdict": "phishing",
+            "Webroot": "malicious",
+            "Avira": "phishing",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "Default Web Site Page",
+        "categories": [
+            "elevated exposure",
+            "Phishing and Other Frauds"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://baiduthi2051.work/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "9.68",
+            "malicious": "2.15",
+            "phishing": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "CyRadar": "malicious",
+            "Webroot": "malicious",
+            "Avira": "phishing",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "Default Web Site Page",
+        "categories": [
+            "elevated exposure",
+            "Phishing and Other Frauds"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://baiduthi2063.work/",
+        "level": "medium",
+        "result": {
+            "clean": "87.80",
+            "unrated": "9.76",
+            "phishing": "1.22",
+            "malicious": "1.22"
+        },
+        "detail": {
+            "Google Safebrowsing": "phishing",
+            "Cyan": "malicious"
+        },
+        "title": "Đăng nhập Facebook| Facebook",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua lay thong tin"
+    }
+]

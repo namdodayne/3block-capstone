@@ -33,9 +33,15 @@ async function checkURLFile(url, API_KEY) {
             });
     });
 }
+module.exports = checkURLFile;
 
 async function test(API_KEY) {
-    const a = await checkURLFile("pornhub.com", API_KEY);
-    console.log(a);
+    try {
+        const a = await checkURLFile("http://anovideo.xyz/	", API_KEY);
+        console.log(a);
+    } catch (error) {
+        console.log(error);
+    }
 }
-test(API_KEY_VIRUSTOTAL[2]);
+
+test(API_KEY_VIRUSTOTAL[14]);

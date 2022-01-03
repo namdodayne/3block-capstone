@@ -1,6 +1,6 @@
 function calculatePercent(temp) {
     //todo Lấy thông tin của trang web
-    const URLcheck = temp.last_final_url;
+    const URLcheck = temp.url;
     const URLcategories = temp.categories;
     const URLtitle = temp.title;
 
@@ -9,7 +9,7 @@ function calculatePercent(temp) {
         listCategories.push(URLcategories[i]);
     }
 
-    const info = { url: URLcheck, categories: listCategories, title: URLtitle };
+    // const info = { url: URLcheck, categories: listCategories, title: URLtitle };
 
     temp = temp.last_analysis_results;
     //Lấy tất cả engineName name lưu vào 1 mảng
@@ -18,7 +18,6 @@ function calculatePercent(temp) {
 
     //Tạo 1 cái map chứa tất cả cái type quét ra đc
     //{ 'clean' => 1, 'unrated' => 1, 'spam' => 1 }
-    //! Sai rồi, cái là bắt đầu từ 0 mới đúng
     const type = new Map();
     for (var k in engineName) {
         type.set(temp[engineName[k]].result, 0);
@@ -41,13 +40,46 @@ function calculatePercent(temp) {
             }
         }
     }
+    //console.log(array);suspicious
+    let phishingValue = 0,
+        maliciousValue = 0,
+        suspiciousValue = 0,
+        spamValue = 0;
+    HighLevel = false;
+    for (var childArray in array) {
+        const childName = array[childArray].name;
+
+        if (childName == "phishing") {
+            phishingValue = array[childArray].value;
+        } else if (childName == "malicious") {
+            maliciousValue = array[childArray].value;
+        } else if (childName == "spam") {
+            spamValue = array[childArray].value;
+        } else if (childName == "suspicious") {
+            suspiciousValue = array[childArray].value;
+        } else if (childName != "clean" && childName != "unrated") {
+            HighLevel = true;
+        }
+    }
+    let level = "low";
+    if (HighLevel) {
+        level = "high";
+    } else if (phishingValue + maliciousValue + spamValue == 1) {
+        level = "low";
+    } else if (phishingValue + maliciousValue + spamValue >= 3) {
+        level = "high";
+    } else if (phishingValue + maliciousValue + spamValue >= 2) {
+        level = "medium";
+    } else if (suspiciousValue != 0) {
+        level = "low";
+    }
+
     //todo lấy tên engineName của những thằng có lỗ hổng
     var resultEngineName = {};
-    //! Code check OBJ rỗng
     // console.log(
     //     Object.keys(resultEngineName).length === 0 &&
     //         resultEngineName.constructor === Object
-    // );
+    // );//todo Nó là {detail} trong finalResult
     for (var engine of engineName) {
         const result = temp[engine].result;
         if (result != "clean" && result != "unrated") {
@@ -55,7 +87,6 @@ function calculatePercent(temp) {
         }
     }
 
-    //! code gốc thuật toán bị sai, sửa lại
     var ketqua = {};
     for (let count = 0; count < array.length; count++) {
         const name = array[count].name;
@@ -65,9 +96,14 @@ function calculatePercent(temp) {
         ketqua[name] = value;
     }
     var FinalResult = {};
+    //url: URLcheck, categories: listCategories, title: URLtitle
+    FinalResult.url = URLcheck;
+    FinalResult.level = level;
     FinalResult.result = ketqua;
     FinalResult.detail = resultEngineName;
-    FinalResult.info = info;
+    FinalResult.title = URLtitle;
+    FinalResult.categories = listCategories;
+
     return FinalResult;
 }
 
