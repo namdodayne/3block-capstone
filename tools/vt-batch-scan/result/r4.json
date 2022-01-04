@@ -1,0 +1,329 @@
+[
+    {
+        "url": "http://520love5599.vip/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "categories": [
+            "information technology",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://52jiahua.com/",
+        "level": "medium",
+        "result": {
+            "clean": "87.10",
+            "unrated": "10.75",
+            "malicious": "2.15"
+        },
+        "detail": {
+            "Dr.Web": "malicious",
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "known infection source"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://537352.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://548048.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "categories": [
+            "newly registered websites",
+            "parked domains",
+            "Unrated",
+            "parked"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://5536688.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "twin",
+        "categories": [
+            "hosted personal pages"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://555like.com/",
+        "level": "high",
+        "result": {
+            "clean": "83.87",
+            "unrated": "10.75",
+            "malicious": "3.23",
+            "phishing": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "CRDF": "malicious",
+            "Google Safebrowsing": "phishing",
+            "Webroot": "malicious",
+            "Chong Lua Dao": "malicious",
+            "G-Data": "malware"
+        },
+        "categories": [
+            "Phishing and Other Frauds"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://5615610.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Công ty",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567.live/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Not Found",
+        "categories": [
+            "games"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567live.app/",
+        "level": "low",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "title": "567 live ✔️ Trang Chủ Tải 567.live | Tải App 567live Mới",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567-live.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567live.tk/",
+        "level": "low",
+        "result": {
+            "clean": "86.02",
+            "unrated": "11.83",
+            "malicious": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "567live.tk",
+        "categories": [
+            "elevated exposure",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567vip.xyz/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "10.75",
+            "malicious": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "categories": [
+            "elevated exposure",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567vv.co/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://58win.com/",
+        "level": "medium",
+        "result": {
+            "clean": "88.17",
+            "unrated": "9.68",
+            "malicious": "1.08",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious",
+            "Kaspersky": "phishing"
+        },
+        "title": "Access denied | 58win.com used Cloudflare to restrict access",
+        "categories": [
+            "games",
+            "gambling"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://5namlienquan-giftcode.com/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "title": "Hosting",
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://63293.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "phishing": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "title": "Bet with 978bet – Live Online Betting Sportsbook – Latest Bets and Odds",
+        "categories": [
+            "media sharing",
+            "parked"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://6372.live/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Live.123",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://639173.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://6523759.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Carrefour",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    }
+]

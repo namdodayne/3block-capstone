@@ -29,7 +29,7 @@ async function checkURLFile(url, API_KEY) {
             .catch(function (err) {
                 //console.log(url, "err");
                 //console.log(err);
-                reject(url, "err");
+                reject(`${url} err`);
             });
     });
 }
@@ -37,11 +37,11 @@ module.exports = checkURLFile;
 
 async function test(API_KEY) {
     try {
-        const a = await checkURLFile("http://anovideo.xyz/	", API_KEY);
+        const a = await checkURLFile("ae288.net", API_KEY);
         console.log(a);
     } catch (error) {
         console.log(error);
     }
 }
 
-test(API_KEY_VIRUSTOTAL[14]);
+test(API_KEY_VIRUSTOTAL[6]);

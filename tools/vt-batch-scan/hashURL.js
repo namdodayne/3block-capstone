@@ -12,7 +12,7 @@ function validURL(url) {
         // }
     }
     results = "http://" + results + "/";
-
+    //console.log(results);
     //! Hash here
     const input = results;
 
