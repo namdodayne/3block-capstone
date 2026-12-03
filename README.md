@@ -10,14 +10,16 @@ Demo video: https://youtu.be/5TwHXPEJLIQ
 
 ## Architecture
 
-| Service | Source | Port | Notes |
+| Service | Source | Host port (127.0.0.1) | Image |
 |---|---|---|---|
-| `mongo` | official `mongo:6` | 27017 | volume `mongo-data` |
-| `api` | `Back-End/` | 5000 | Express 4 + mongoose 6; URL checks, black/white/gray lists, admin routes |
-| `auth` | `Admin/Authorization-Server/` | 4001 | JWT auth: `/register`, `/login`, `/refresh`, `/welcome` |
-| `web` | `Front-End/` | 3000 | CRA 4 / React 17 / MUI 5 dev server (Node 16) |
-| `admin` | `Admin/Front-End/` | 8080 | static jQuery/Bootstrap admin (nginx) |
+| `mongo` | official `mongo:7.0` | not published | volume `mongo-data` |
+| `api` | `Back-End/` | `${API_HOST_PORT:-5000}` | node:24-alpine, Express 4 + mongoose 6 |
+| `auth` | `Admin/Authorization-Server/` | 4001 | node:24-alpine, JWT auth (`/register`, `/login`, `/refresh`, `/welcome`) |
+| `web` | `Front-End/` | 3000 | CRA 4 build (node:24 + `--openssl-legacy-provider`) served by nginx |
+| `admin` | `Admin/Front-End/` | 8080 | static jQuery admin on nginx; `config.js` rendered from `API_URL`/`AUTH_URL` at start |
 | `seed` | `seed/` | - | one-shot demo data (compose profile `seed`) |
+
+`mongo`, `api` and `auth` have healthchecks (`/health` on api and auth); `web` waits for them. Containers run as non-root. `.env` is injected with `env_file`; `secrets.json` is mounted as a compose secret and never copied into an image.
 
 The Chrome extension (`Extension-Chrome/`, Manifest V3) calls the API at `http://localhost:5000` (constant `API_URL` at the top of `popup.js` and `background.js`). Load it unpacked from `chrome://extensions`.
 
@@ -28,20 +30,24 @@ cp .env.example .env
 cp secrets.example.json secrets.json      # VirusTotal key array; fake values are fine
 docker compose up --build -d
 docker compose --profile seed run --rm seed
+Admin/Authorization-Server/smoke.sh       # optional auth smoke check
 ```
 
 - Web: http://localhost:3000
-- Admin: http://localhost:8080 (endpoints set in `Admin/Front-End/config.js`)
-- API: http://localhost:5000/ returns `{"status":"ok"}`
+- Admin: http://localhost:8080
+- API: http://localhost:5000/health returns `{"status":"ok"}`
 
-Local test login (local only, created by the seed): **admin / admin123** (change with `SEED_ADMIN_USER` / `SEED_ADMIN_PASSWORD`).
+Local test login (local only, created by the seed): **admin / admin123** (change with `SEED_ADMIN_USER` / `SEED_ADMIN_PASSWORD`). The admin login page also needs Google reCAPTCHA, which only works online.
 
 The seed inserts 30 high-risk records from `AllResult.json` into `blacklistpublics` and `scanvirustotalresults`, 30 clean (`level: none`) scan results, and `example.com/.org/.net` into the whitelist. It does not import the full datasets or the 18+ lists.
 
-On macOS, AirPlay Receiver holds port 5000. Set `API_HOST_PORT=5050` in `.env` and point `REACT_APP_API_URL` and `Admin/Front-End/config.js` at it.
+On macOS, AirPlay Receiver holds port 5000. Set `API_HOST_PORT=5050` and `REACT_APP_API_URL=http://localhost:5050` in `.env`, then rebuild `web` (CRA bakes `REACT_APP_*` in at build time). The admin page picks the URL up on restart.
+
+Firebase, Mapbox, Auth0 and Cognito need their own keys. With empty keys the app loads and Firebase login is disabled.
 
 ### Configuration
 
+- Images and icons that were hosted on GitHub Pages are vendored in `Front-End/public/image-hosting/`; Iconify icons are bundled (`Front-End/src/components/iconify-bundle.json`, regenerate with `Front-End/scripts/build-icon-bundle.js` when adding icons).
 - Single values (JWT secrets, urlscan / Safe Browsing / Azure keys, `REACT_APP_*`) live in `.env` (gitignored). `.env.example` lists them.
 - VirusTotal keys live in `secrets.json` (gitignored) as `{"virusTotalKeys": [...]}`. `Back-End`, `tools/vt-batch-scan` and `legacy/vt-backend-2022-01` read it (override with `SECRETS_FILE`).
 - `ACCESS_TOKEN_KEY` must be the same for `api` and `auth`.

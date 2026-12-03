@@ -1,2 +1,13 @@
 node_modules
+.git
+build
+.env
+.env.*
+secrets.json
 Dockerfile
+.dockerignore
+function/virusTotal/ResultCaseMalicious
+function/virusTotal/ResultCase18
+Plus18.json
+takeScreenShot.js
+function/virusTotal/toolAutoScanListURL.js

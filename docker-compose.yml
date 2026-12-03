@@ -1,56 +1,87 @@
-x-db: &db
+x-db-env: &db-env
   DB_LIST_PUBLIC: mongodb://mongo:27017/3block-public
   DB_List_4M: mongodb://mongo:27017/3block-4m
   MONGO_URI: mongodb://mongo:27017/3block-auth
 
+x-common: &common
+  restart: unless-stopped
+  networks: [app]
+
+x-node-common: &node-common
+  <<: *common
+  env_file: .env
+  depends_on:
+    mongo:
+      condition: service_healthy
+
 services:
   mongo:
-    image: mongo:6
-    ports: ["27017:27017"]
+    <<: *common
+    image: mongo:7.0
     volumes: [mongo-data:/data/db]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
 
   api:
+    <<: *node-common
     build: ./Back-End
-    env_file: .env
     environment:
-      <<: *db
-      PORT: 5000
-      SECRETS_FILE: /run/secrets.json
-    volumes: ["./secrets.json:/run/secrets.json:ro"]
-    ports: ["${API_HOST_PORT:-5000}:5000"]
-    depends_on: [mongo]
+      <<: *db-env
+      SECRETS_FILE: /run/secrets/vt_keys
+    secrets: [vt_keys]
+    ports: ["127.0.0.1:${API_HOST_PORT:-5000}:5000"]
 
   auth:
+    <<: *node-common
     build: ./Admin/Authorization-Server
-    env_file: .env
-    environment:
-      <<: *db
-      PORT: 4001
-    ports: ["4001:4001"]
-    depends_on: [mongo]
+    environment: *db-env
+    ports: ["127.0.0.1:4001:4001"]
 
   web:
-    build: ./Front-End
-    env_file: .env
-    environment:
-      NODE_OPTIONS: --max-old-space-size=4096
-      BROWSER: none
-    ports: ["3000:3000"]
-    depends_on: [api, auth]
+    <<: *common
+    build:
+      context: ./Front-End
+      args:
+        REACT_APP_API_URL: ${REACT_APP_API_URL:-http://localhost:5000}
+        REACT_APP_AUTH_URL: ${REACT_APP_AUTH_URL:-http://localhost:4001}
+        REACT_APP_FIREBASE_API_KEY: ${REACT_APP_FIREBASE_API_KEY:-}
+        REACT_APP_MAPBOX: ${REACT_APP_MAPBOX:-}
+    ports: ["127.0.0.1:3000:8080"]
+    depends_on:
+      api: { condition: service_healthy }
+      auth: { condition: service_healthy }
 
   admin:
+    <<: *common
     build: ./Admin/Front-End
-    ports: ["8080:80"]
+    environment:
+      API_URL: ${REACT_APP_API_URL:-http://localhost:5000}
+      AUTH_URL: ${REACT_APP_AUTH_URL:-http://localhost:4001}
+    ports: ["127.0.0.1:8080:8080"]
 
   seed:
     build: ./seed
     profiles: [seed]
+    networks: [app]
     env_file: .env
     environment:
-      <<: *db
+      <<: *db-env
       SEED_DATA_DIR: /data
     volumes: ["./Back-End/function/virusTotal/ResultCaseMalicious:/data:ro"]
-    depends_on: [mongo]
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+secrets:
+  vt_keys:
+    file: ./secrets.json
+
+networks:
+  app:
 
 volumes:
   mongo-data:

@@ -23,7 +23,7 @@ const GrayListModel = new mongoose.Schema(
         image: {
             type: String,
             default:
-                "https://votuenam.github.io/image-hosting/imageDefault.jpg",
+                "/image-hosting/imageDefault.jpg",
         },
         isCheck: {
             type: String,

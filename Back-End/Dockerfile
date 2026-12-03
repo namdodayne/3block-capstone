@@ -1,10 +1,18 @@
-FROM node:16-bullseye-slim
+# syntax=docker/dockerfile:1
+FROM node:24.11-alpine AS deps
 WORKDIR /app
-# takeScreenShot.js is opt-in only; skip the Chromium download.
-ENV PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true
-COPY package*.json ./
-RUN npm ci --omit=dev
-COPY . .
+# Screenshot feature is opt-in only; never download Chromium.
+ENV PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true PUPPETEER_SKIP_DOWNLOAD=true
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force
+
+FROM node:24.11-alpine
+WORKDIR /app
+ENV NODE_ENV=production PORT=5000
+COPY --from=deps --chown=node:node /app/node_modules ./node_modules
+COPY --chown=node:node . .
+USER node
 EXPOSE 5000
-# Plain node instead of the pm2 cluster used on Heroku.
+HEALTHCHECK --interval=10s --timeout=3s --start-period=10s --retries=5 \
+  CMD wget -qO- http://127.0.0.1:$PORT/health >/dev/null || exit 1
 CMD ["node", "index.js"]

@@ -17,7 +17,9 @@ app.use(methodOverride("_method"));
 app.get("/welcome", auth, (req, res) => {
     res.status(200).send("Welcome 🙌 ");
 });
-app.get("/", (req, res) => res.json({ status: "ok", service: "3block-api" }));
+const health = (req, res) => res.json({ status: "ok", service: "3block-api" });
+app.get("/", health);
+app.get("/health", health);
 
 //connect router
 route(app);
