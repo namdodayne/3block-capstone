@@ -17,12 +17,6 @@ SocialsButton.propTypes = {
 export default function SocialsButton({ initialColor = false, simple = true, links = {}, sx, ...other }) {
   const SOCIALS = [
     {
-      name: 'FaceBook',
-      icon: 'eva:facebook-fill',
-      socialColor: '#1877F2',
-      path: links.facebook || '/404',
-    },
-    {
       name: 'Github',
       icon: 'ant-design:github-filled',
       socialColor: '#E02D69',

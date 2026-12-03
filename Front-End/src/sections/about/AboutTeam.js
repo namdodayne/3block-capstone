@@ -50,26 +50,21 @@ export default function AboutTeam() {
 
   const linkSocial = [
     {
-      facebook: '#',
       github: 'https://github.com/namdodayne',
       linkedin: 'https://www.linkedin.com/in/namdo-eut/',
     },
     {
-      facebook: '#',
       github: 'https://github.com/Nguyen-Minh-Long',
     },
     {
-      facebook: '#',
       github: 'https://github.com/NguyenVu1310',
       linkedin: 'https://www.linkedin.com/in/nguyenvu2608/',
     },
     {
-      facebook: '#',
       github: 'https://github.com/Thailee2710',
       linkedin: 'https://www.linkedin.com/in/thaile2710/',
     },
     {
-      facebook: '#',
     },
   ];
   for (let i in _carouselsMembers) {

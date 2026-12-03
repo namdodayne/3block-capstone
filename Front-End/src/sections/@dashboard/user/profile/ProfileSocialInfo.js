@@ -22,7 +22,7 @@ ProfileSocialInfo.propTypes = {
 };
 
 export default function ProfileSocialInfo({ profile }) {
-  const { facebookLink, instagramLink, linkedinLink, twitterLink } = profile;
+  const { instagramLink, linkedinLink, twitterLink } = profile;
 
   const SOCIALS = [
     {
@@ -39,11 +39,6 @@ export default function ProfileSocialInfo({ profile }) {
       name: 'Instagram',
       icon: <IconStyle icon={'ant-design:instagram-filled'} color="#D7336D" />,
       href: instagramLink,
-    },
-    {
-      name: 'Facebook',
-      icon: <IconStyle icon={'eva:facebook-fill'} color="#1877F2" />,
-      href: facebookLink,
     },
   ];
 
