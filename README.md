@@ -1,75 +1,68 @@
 # 3Block
 
-3Block was the IAP491 capstone project at FPT University (2021–2023): a URL-safety checker. It combines VirusTotal, Google Safe Browsing, urlscan.io and Azure Computer Vision (18+ image detection) behind one API. A web app, a jQuery admin panel and a Chrome extension use that API.
+A URL-safety checker that combines several threat-intelligence services behind one API, with a web app, an admin panel and a Chrome extension.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/web-home.png" alt="Web app home page"></td>
+    <td width="50%"><img src="docs/screenshots/web-scan.png" alt="URL detail page"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/web-about.png" alt="About page"></td>
+    <td width="50%"><img src="docs/screenshots/admin-dashboard.png" alt="Admin dashboard"></td>
+  </tr>
+</table>
 
 Demo video: https://youtu.be/5TwHXPEJLIQ
 
-> **Archive notice.** The original API keys and the hosted services (Heroku, Firebase, MongoDB Atlas) no longer exist. The stack runs locally, but external lookups (VirusTotal, urlscan, Safe Browsing, Azure) fail unless you add your own keys.
+## What it is
 
-> **Warning: real malicious and adult URLs.** `Back-End/function/virusTotal/ResultCaseMalicious/`, `Back-End/function/virusTotal/ResultCase18/`, `Back-End/Plus18.json` and `tools/vt-batch-scan/result/` contain real phishing, malware and adult-site URLs collected during the project. Do not open or visit them.
-
-## Architecture
-
-| Service | Source | Host port (127.0.0.1) | Image |
-|---|---|---|---|
-| `mongo` | official `mongo:7.0` | not published | volume `mongo-data` |
-| `api` | `Back-End/` | `${API_HOST_PORT:-5000}` | node:24-alpine, Express 4 + mongoose 6 |
-| `auth` | `Admin/Authorization-Server/` | 4001 | node:24-alpine, JWT auth (`/register`, `/login`, `/refresh`, `/welcome`) |
-| `web` | `Front-End/` | 3000 | CRA 4 build (node:24 + `--openssl-legacy-provider`) served by nginx |
-| `admin` | `Admin/Front-End/` | 8080 | static jQuery admin on nginx; `config.js` rendered from `API_URL`/`AUTH_URL` at start |
-| `seed` | `seed/` | - | one-shot demo data (compose profile `seed`) |
-
-`mongo`, `api` and `auth` have healthchecks (`/health` on api and auth); `web` waits for them. Containers run as non-root. `.env` is injected with `env_file`; `secrets.json` is mounted as a compose secret and never copied into an image.
-
-The Chrome extension (`Extension-Chrome/`, Manifest V3) calls the API at `http://localhost:5000` (constant `API_URL` at the top of `popup.js` and `background.js`). Load it unpacked from `chrome://extensions`.
+- Checks a URL against VirusTotal, Google Safe Browsing and urlscan.io, and uses Azure Computer Vision to detect 18+ content.
+- Keeps public blacklists, whitelists and a user-suggested graylist in MongoDB.
+- Ships a React web app, a jQuery admin panel, a JWT auth server and a Chrome (Manifest V3) extension.
+- Built in 2021–2023 as the IAP491 capstone project at FPT University.
 
 ## Quick start
 
 ```sh
-cp .env.example .env
-cp secrets.example.json secrets.json      # VirusTotal key array; fake values are fine
+cp .env.example .env && cp secrets.example.json secrets.json
 docker compose up --build -d
 docker compose --profile seed run --rm seed
-Admin/Authorization-Server/smoke.sh       # optional auth smoke check
 ```
 
-- Web: http://localhost:3000
-- Admin: http://localhost:8080
-- API: http://localhost:5000/health returns `{"status":"ok"}`
+Open http://localhost:3000 (web) and http://localhost:8080 (admin).
 
-Local test login (local only, created by the seed): **admin / admin123** (change with `SEED_ADMIN_USER` / `SEED_ADMIN_PASSWORD`). The admin login page also needs Google reCAPTCHA, which only works online.
+## Services
 
-The seed inserts 30 high-risk records from `AllResult.json` into `blacklistpublics` and `scanvirustotalresults`, 30 clean (`level: none`) scan results, and `example.com/.org/.net` into the whitelist. It does not import the full datasets or the 18+ lists.
+| Service | Source | Port (127.0.0.1) |
+|---|---|---|
+| `web` | `Front-End/` (React 17, CRA build on nginx) | 3000 |
+| `admin` | `Admin/Front-End/` (static, nginx) | 8080 |
+| `api` | `Back-End/` (Express, mongoose) | 5000 (`API_HOST_PORT`) |
+| `auth` | `Admin/Authorization-Server/` (JWT) | 4001 |
+| `mongo` | `mongo:7.0` | not published |
+| `seed` | `seed/` (one-shot, profile `seed`) | - |
 
-On macOS, AirPlay Receiver holds port 5000. Set `API_HOST_PORT=5050` and `REACT_APP_API_URL=http://localhost:5050` in `.env`, then rebuild `web` (CRA bakes `REACT_APP_*` in at build time). The admin page picks the URL up on restart.
-
-Firebase, Mapbox, Auth0 and Cognito need their own keys. With empty keys the app loads and Firebase login is disabled.
-
-### Configuration
-
-- Images and icons that were hosted on GitHub Pages are vendored in `Front-End/public/image-hosting/`; Iconify icons are bundled (`Front-End/src/components/iconify-bundle.json`, regenerate with `Front-End/scripts/build-icon-bundle.js` when adding icons).
-- Single values (JWT secrets, urlscan / Safe Browsing / Azure keys, `REACT_APP_*`) live in `.env` (gitignored). `.env.example` lists them.
-- VirusTotal keys live in `secrets.json` (gitignored) as `{"virusTotalKeys": [...]}`. `Back-End`, `tools/vt-batch-scan` and `legacy/vt-backend-2022-01` read it (override with `SECRETS_FILE`).
-- `ACCESS_TOKEN_KEY` must be the same for `api` and `auth`.
-- Safety switches, both off by default: `ENABLE_AUTO_SCAN=true` lets `toolAutoScanListURL.js` send the URL lists to VirusTotal; `ENABLE_SCREENSHOT=true` lets `Back-End/takeScreenShot.js` open a headless browser.
+On macOS, AirPlay holds port 5000. Set `API_HOST_PORT=5050` and `REACT_APP_API_URL=http://localhost:5050` in `.env`, then rebuild `web`.
 
 ## Repository layout
 
 ```
-Back-End/                  main API (Express, mongoose)
-Admin/Authorization-Server JWT auth server
-Admin/Front-End/           admin panel (static)
-Front-End/                 user web app (CRA)
-Extension-Chrome/          Chrome MV3 extension (history from the 3blockExtension repo)
-Email-Reset-Password/      reset-password email template
-legacy/prototype-2021/     first prototype (Express + handlebars, empty CRA frontend)
-legacy/landing-page/       static landing page
-legacy/vt-backend-2022-01/ earliest VirusTotal backend (Jan 2022)
-tools/vt-batch-scan/       standalone VirusTotal batch-scan script and its results
-seed/                      demo-data seed script
+Back-End/                 main API
+Admin/                    auth server + admin panel
+Front-End/                web app
+Extension-Chrome/         Chrome extension (API_URL at the top of popup.js / background.js)
+seed/                     demo-data seed
+legacy/                   2021 prototype, landing page, first VirusTotal backend
+tools/vt-batch-scan/      VirusTotal batch-scan script
 ```
 
-The Git history merges the original repositories. Secrets were scrubbed from the whole history and committed `node_modules/` and `.env` files were removed.
+## Notes
+
+- **The original API keys and hosted services (Heroku, Firebase, MongoDB Atlas) are gone.** External lookups fail until you add your own keys in `.env` and `secrets.json`. Web login uses Firebase and needs a Firebase project.
+- **Real malicious and adult URLs.** `Back-End/function/virusTotal/ResultCaseMalicious/`, `Back-End/function/virusTotal/ResultCase18/`, `Back-End/Plus18.json` and `tools/vt-batch-scan/result/` hold real phishing, malware and adult-site URLs. Do not open them.
+- **Local-only test login.** The seed creates `admin` / `admin123` in the auth DB. The admin login page also needs Google reCAPTCHA, which only works online. `Admin/Authorization-Server/smoke.sh` checks the auth API.
+- `ENABLE_AUTO_SCAN` and `ENABLE_SCREENSHOT` stay `false` unless you really want to send URL lists to VirusTotal or open them in a headless browser.
 
 ## Credits
 
