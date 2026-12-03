@@ -66,4 +66,4 @@ tools/vt-batch-scan/      VirusTotal batch-scan script
 
 ## Credits
 
-3Block Team: [namdodayne](https://github.com/namdodayne), [thailxo](https://github.com/thailxo).
+3Block Team: [namdodayne](https://github.com/namdodayne), [Thailee2710](https://github.com/Thailee2710).
