@@ -102,7 +102,7 @@ export default function MailCompose({ isOpenCompose, onCloseCompose, getMail }) 
     }
     // console.log(nameUser);
     nameUser = nameUser?.displayName || nameUser?.email;
-    fetch('https://api3blockserver.herokuapp.com/api/3block/system/postMessage', {
+    fetch(process.env.REACT_APP_API_URL + '/api/3block/system/postMessage', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({

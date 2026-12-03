@@ -20,7 +20,7 @@ export default function ShopProductSearch({ black, setBlack, setPage, gender }) 
   const [isLoading, setIsLoading] = useState(false);
   function getBlackList() {
     setIsLoading(true);
-    fetch('https://api3blockserver.herokuapp.com/db/api/system/3block/getAllBlackPublic', {
+    fetch(process.env.REACT_APP_API_URL + '/db/api/system/3block/getAllBlackPublic', {
       method: 'GET',
       headers: { 'Content-Type': 'application/json' },
     })

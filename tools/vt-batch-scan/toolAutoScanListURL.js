@@ -108,4 +108,6 @@ async function test() {
     }
 }
 
-test();
+// Safety: this sends every listed (real malicious) URL to VirusTotal. Opt in explicitly.
+if (process.env.ENABLE_AUTO_SCAN === "true") test();
+else console.log("Auto scan disabled. Set ENABLE_AUTO_SCAN=true to run it.");

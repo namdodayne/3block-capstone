@@ -1,11 +1,11 @@
 // ----------------------------------------------------------------------
 
 export const fullName = [
-  'Võ Tuệ Nam',
-  'Nguyễn Minh Long',
-  'Nguyễn Tấn Vũ',
-  'Lê Quốc Thái',
-  'Nguyễn Phạm Đình Phúc',
+  'Team member 2',
+  'Team member 6',
+  'Team member 3',
+  'Team member 5',
+  'Team member 1',
   'Lainey Davidson',
   'Cristopher Cardenas',
   'Melanie Noble',

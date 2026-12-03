@@ -1,3 +1,6 @@
+// Back-End API base URL (no trailing slash).
+const API_URL = "http://localhost:5000";
+
 // document.addEventListener("contextmenu", (event) => event.preventDefault());
 var clean;
 var malicious;
@@ -8,7 +11,7 @@ var pattern =
 async function getdata(url) {
     if (pattern.test(url) === true) {
         fetch(
-            "https://api3blockserver.herokuapp.com/api/3block/system/virustotal/v3",
+            API_URL + "/api/3block/system/virustotal/v3",
             {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },

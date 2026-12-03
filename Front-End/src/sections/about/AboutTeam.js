@@ -51,7 +51,7 @@ export default function AboutTeam() {
   const linkSocial = [
     {
       facebook: '#',
-      github: 'https://github.com/VoTueNam',
+      github: 'https://github.com/namdodayne',
       linkedin: 'https://www.linkedin.com/in/namdo-eut/',
     },
     {

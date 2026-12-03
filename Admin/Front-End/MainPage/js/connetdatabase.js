@@ -1,7 +1,7 @@
 function welcome() {
     return new Promise((resolve, reject) => {
         const accesstoken = localStorage.getItem("accesstoken");
-        fetch("https://admin3blockserver.herokuapp.com/welcome", {
+        fetch(window.AUTH_URL + "/welcome", {
             method: "GET",
             headers: { "x-access-token": accesstoken },
         })
@@ -23,7 +23,7 @@ function welcome() {
 
 function refreshtoken() {
     var refreshtoken = localStorage.getItem("refreshtoken");
-    fetch("https://admin3blockserver.herokuapp.com/refresh", {
+    fetch(window.AUTH_URL + "/refresh", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -44,7 +44,7 @@ function getBlack() {
         .getElementById("RefreshButton")
         .setAttribute("class", "fa fa-spinner fa-pulse fa-3x fa-fw");
     fetch(
-        "https://admin3blockapi.herokuapp.com/db/api/system/3block/getAllBlackPublic",
+        window.API_URL + "/db/api/system/3block/getAllBlackPublic",
         {
             method: "GET",
         }
@@ -75,7 +75,7 @@ function getWhite() {
     const accesstoken = localStorage.getItem("accesstoken");
     //White
     fetch(
-        "https://admin3blockapi.herokuapp.com/db/api/system/3block/getAllWhitePublic",
+        window.API_URL + "/db/api/system/3block/getAllWhitePublic",
         // "http://localhost:3000/whitelist/getAllWhitePublic",
         {
             method: "GET",
@@ -111,7 +111,7 @@ function getGray() {
         .getElementById("RefreshButton")
         .setAttribute("class", "fa fa-spinner fa-pulse fa-3x fa-fw");
     fetch(
-        "https://admin3blockapi.herokuapp.com/user/gray/system/3block/getAll",
+        window.API_URL + "/user/gray/system/3block/getAll",
         {
             method: "GET",
         }

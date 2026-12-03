@@ -509,7 +509,7 @@ function confirmdeleteSearch(URLDES, STT, ID) {
 function destroy(urldestroy) {
     //API Real Delete
     fetch(
-        "https://admin3blockapi.herokuapp.com/user/gray/system/3block/realDeleteGray",
+        window.API_URL + "/user/gray/system/3block/realDeleteGray",
         {
             method: "DELETE",
             headers: {
@@ -528,7 +528,7 @@ function destroy(urldestroy) {
 function restore(urlrestore) {
     //API Restore
     fetch(
-        "https://admin3blockapi.herokuapp.com/user/gray/system/3block/restoreGray",
+        window.API_URL + "/user/gray/system/3block/restoreGray",
         {
             method: "PATCH",
             headers: {
@@ -659,7 +659,7 @@ function refresh() {
         .setAttribute("class", "fa fa-spinner fa-pulse fa-3x fa-fw");
     //API Trash GrayList
     fetch(
-        "https://admin3blockapi.herokuapp.com/user/gray/system/3block/getGrayTrash",
+        window.API_URL + "/user/gray/system/3block/getGrayTrash",
         {
             method: "GET",
             headers: {

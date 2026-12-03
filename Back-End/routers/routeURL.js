@@ -10,7 +10,7 @@ router.get("/getAllWhitePublic", urlController.getAllWhitePublic);
 router.get("/getAll4MList", urlController.getAll4MList);
 
 //Check exist in list
-// router.post("/checkBlackPublic", urlController.checkBlackPublic);
+router.post("/checkBlackPublic", urlController.checkBlackPublic);
 // router.post("/checkWhitePublic", urlController.checkWhitePublic);
 // router.post("/checkIn4MList", urlController.checkIn4MList);
 

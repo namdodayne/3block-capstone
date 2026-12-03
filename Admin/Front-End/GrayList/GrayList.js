@@ -482,7 +482,7 @@ function pageButtonSearch(pages) {
 //         newurl = domain(newurl);
 //         // API Create New URL
 //         fetch(
-//             "https://admin3blockapi.herokuapp.com/db/api/system/3block/createWhiteList",
+//             window.API_URL + "/db/api/system/3block/createWhiteList",
 //             {
 //                 method: "POST",
 //                 headers: { "Content-Type": "application/json" },
@@ -509,7 +509,7 @@ function pageButtonSearch(pages) {
 function deleted(urldelete) {
     //API Soft Delete
     fetch(
-        "https://admin3blockapi.herokuapp.com/user/gray/system/3block/softDeleteOne",
+        window.API_URL + "/user/gray/system/3block/softDeleteOne",
         {
             method: "DELETE",
             headers: {
@@ -527,7 +527,7 @@ function deleted(urldelete) {
 //Edit isCheck=yes
 function editYES(URLEDIT) {
     fetch(
-        "https://admin3blockapi.herokuapp.com/user/gray/system/3block/confirmOne",
+        window.API_URL + "/user/gray/system/3block/confirmOne",
         {
             method: "POST",
             headers: {
@@ -557,7 +557,7 @@ function editYES(URLEDIT) {
 //Edit isCheck=No
 function editNo(URLEDIT, ID) {
     fetch(
-        "https://admin3blockapi.herokuapp.com/user/gray/system/3block/confirmOne",
+        window.API_URL + "/user/gray/system/3block/confirmOne",
         {
             method: "POST",
             headers: {
@@ -591,7 +591,7 @@ function TrashPage() {
         .setAttribute("class", "fa fa-spinner fa-pulse fa-3x fa-fw");
     //API Trash GrayList
     fetch(
-        "https://admin3blockapi.herokuapp.com/user/gray/system/3block/getGrayTrash",
+        window.API_URL + "/user/gray/system/3block/getGrayTrash",
         {
             method: "GET",
             headers: {

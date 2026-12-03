@@ -16,7 +16,7 @@ document
         } else {
             // evt.preventDefault();
             // await authentication(UserName, PassWord);
-            fetch("https://admin3blockserver.herokuapp.com/login", {
+            fetch(window.AUTH_URL + "/login", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({
@@ -48,7 +48,7 @@ document
         }
     });
 function authentication(UserName, PassWord) {
-    fetch("https://admin3blockserver.herokuapp.com/login", {
+    fetch(window.AUTH_URL + "/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

@@ -12,7 +12,7 @@ function show(number) {
     document
         .getElementById("RefreshButton")
         .setAttribute("class", "fa fa-spinner fa-pulse fa-3x fa-fw");
-    fetch("https://admin3blockapi.herokuapp.com/api/3block/system/getCache18", {
+    fetch(window.API_URL + "/api/3block/system/getCache18", {
         method: "GET",
         headers: {
             "Content-Type": "application/json",
@@ -149,7 +149,7 @@ function searchurl(number) {
     keyword = document.getElementById("searching").value;
     state.page = number;
     // document.getElementById('RefreshButton').setAttribute("class", "fa fa-spinner fa-pulse fa-3x fa-fw")
-    fetch("https://admin3blockapi.herokuapp.com/api/3block/system/getCache18", {
+    fetch(window.API_URL + "/api/3block/system/getCache18", {
         method: "GET",
         headers: {
             "Content-Type": "application/json",
@@ -302,7 +302,7 @@ function addURL() {
         newurl = domain(newurl);
         // API Create New URL
         fetch(
-            "https://admin3blockapi.herokuapp.com/api/3block/system/postCache18",
+            window.API_URL + "/api/3block/system/postCache18",
             {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },

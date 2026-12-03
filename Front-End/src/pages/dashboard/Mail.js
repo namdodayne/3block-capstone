@@ -74,7 +74,7 @@ export default function Mail() {
     </Page>
   );
   function getMail() {
-    fetch('https://api3blockserver.herokuapp.com/api/3block/system/getMessage', {
+    fetch(process.env.REACT_APP_API_URL + '/api/3block/system/getMessage', {
       method: 'GET',
       headers: { 'Content-Type': 'application/json' },
     })

@@ -62,7 +62,7 @@ export default function LoginForm() {
         // console.log(res);
         localStorage.setItem('user', JSON.stringify(res.user));
         setIsSubmittings(false);
-        fetch('https://api3blockserver.herokuapp.com/user/gray/system/3block/getName', {
+        fetch(process.env.REACT_APP_API_URL + '/user/gray/system/3block/getName', {
           method: 'GET',
           headers: { 'Content-Type': 'application/json' },
         })

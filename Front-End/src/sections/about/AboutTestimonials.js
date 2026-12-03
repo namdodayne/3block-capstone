@@ -14,37 +14,37 @@ import { MotionInView, varFade } from '../../components/animate';
 
 const TESTIMONIALS = [
   {
-    name: 'Nguyễn Phạm Đình Phúc',
+    name: 'Team member 1',
     rating: 5,
     dateCreate: 'January 19, 2022',
     content: `Excellent Work! Thanks a lot!`,
   },
   {
-    name: 'Võ Tuệ Nam',
+    name: 'Team member 2',
     rating: 5,
     dateCreate: 'April 1, 2022',
     content: `It's a very good dashboard and we are really liking the product . We've done some things, like migrate to TS and implementing a react useContext api, to fit our job methodology but the product is one of the best in terms of design and application architecture. The team did a really good job.`,
   },
   {
-    name: 'Nguyễn Tấn Vũ',
+    name: 'Team member 3',
     rating: 5,
     dateCreate: 'May 2, 2022',
     content: `Customer support is realy fast and helpful the desgin of this theme is looks amazing also the code is very clean and readble realy good job !`,
   },
   {
-    name: 'Mr. Triết',
+    name: 'Team member 4',
     rating: 5,
     dateCreate: 'May 19, 2022',
     content: `Amazing, really good code quality and gives you a lot of examples for implementations.`,
   },
   {
-    name: 'Lê Quốc Thái',
+    name: 'Team member 5',
     rating: 5,
     dateCreate: 'February 30, 2022',
     content: `Got a few questions after purchasing the product. The owner responded very fast and very helpfull. Overall the code is excellent and works very good. 5/5 stars!`,
   },
   {
-    name: 'Nguyễn Minh Long',
+    name: 'Team member 6',
     rating: 5,
     dateCreate: 'February 14, 2022',
     content: `Our ultimate goal is to provide services and extensions that make you happy and use them every day. That's why we are constantly improving our extension to improve the performance in delivering services to our users every day. This is the motivation for us to provide the best service.`,

@@ -361,7 +361,7 @@ function addURL() {
         newurl = domain(newurl);
         // API Create New URL
         fetch(
-            "https://admin3blockapi.herokuapp.com/db/api/system/3block/createWhiteList",
+            window.API_URL + "/db/api/system/3block/createWhiteList",
             {
                 method: "POST",
                 headers: {
@@ -392,7 +392,7 @@ function addURL() {
 function deleted(urldelete) {
     //API Soft Delete
     fetch(
-        "https://admin3blockapi.herokuapp.com/db/api/system/3block/softDeleteWhite",
+        window.API_URL + "/db/api/system/3block/softDeleteWhite",
         {
             method: "DELETE",
             headers: {
@@ -414,7 +414,7 @@ function TrashPage() {
         .setAttribute("class", "fa fa-spinner fa-pulse fa-3x fa-fw");
     //API Trash WhiteList
     fetch(
-        "https://admin3blockapi.herokuapp.com/db/api/system/3block/getWhiteTrash",
+        window.API_URL + "/db/api/system/3block/getWhiteTrash",
         {
             method: "GET",
             headers: {

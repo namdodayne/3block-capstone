@@ -21,31 +21,31 @@ import MyAvatar from '../../../../components/MyAvatar';
 // var MostUsers = [
 //   {
 //     // avatar: 'https://votuenam.github.io/image-hosting/AvatarMember/Avatar1.jpg',
-//     name: 'Võ Tuệ Nam',
+//     name: 'Team member 2',
 //     roomType: 'success',
 //     data: [50, 12, 3],
 //   },
 //   {
 //     avatar: 'https://votuenam.github.io/image-hosting/AvatarMember/Avatar2.jpg',
-//     name: 'Nguyễn Minh Long',
+//     name: 'Team member 6',
 //     roomType: 'info',
 //     data: [20, 13, 90],
 //   },
 //   {
 //     avatar: 'https://votuenam.github.io/image-hosting/AvatarMember/Avatar3.jpg',
-//     name: 'Nguyễn Tấn Vũ',
+//     name: 'Team member 3',
 //     roomType: 'warning',
 //     data: [10, 100, 23],
 //   },
 //   {
 //     avatar: 'https://votuenam.github.io/image-hosting/AvatarMember/Avatar4.jpg',
-//     name: 'Lê Quốc Thái',
+//     name: 'Team member 5',
 //     roomType: 'info',
 //     data: [12, 23, 33],
 //   },
 //   {
 //     avatar: 'https://votuenam.github.io/image-hosting/AvatarMember/Avatar5.jpg',
-//     name: 'Nguyễn Phạm Đình Phúc',
+//     name: 'Team member 1',
 //     roomType: 'warning',
 //     data: [33, 55, 1],
 //   },

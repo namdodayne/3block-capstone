@@ -92,7 +92,7 @@ export default function AppWelcome({ domain, url, screenshot, report }) {
     setIsLoading(true);
     const urlForScan = url;
     console.log('zo');
-    fetch('https://api3blockserver.herokuapp.com/api/3block/system/urlscan/v100', {
+    fetch(process.env.REACT_APP_API_URL + '/api/3block/system/urlscan/v100', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -129,7 +129,7 @@ export default function AppWelcome({ domain, url, screenshot, report }) {
   }
 
   function getURLScanList() {
-    fetch('https://api3blockserver.herokuapp.com/api/3block/system/GetAllURLScan', {
+    fetch(process.env.REACT_APP_API_URL + '/api/3block/system/GetAllURLScan', {
       method: 'GET',
       headers: { 'Content-Type': 'application/json' },
     })

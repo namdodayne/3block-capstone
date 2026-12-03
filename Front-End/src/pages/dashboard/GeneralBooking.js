@@ -113,7 +113,7 @@ export default function GeneralBooking() {
   );
 }
 function getGrayLists() {
-  fetch('https://api3blockserver.herokuapp.com/user/gray/system/3block/getAll', {
+  fetch(process.env.REACT_APP_API_URL + '/user/gray/system/3block/getAll', {
     method: 'GET',
     headers: { 'Content-Type': 'application/json' },
   })

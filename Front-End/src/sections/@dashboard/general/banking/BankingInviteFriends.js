@@ -62,7 +62,7 @@ export default function BankingInviteFriends({
     }
     // console.log('submit ' + submitValue);
     // console.log(currentUser.displayName);
-    fetch('https://api3blockserver.herokuapp.com/user/gray/system/3block/createNew', {
+    fetch(process.env.REACT_APP_API_URL + '/user/gray/system/3block/createNew', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -80,7 +80,7 @@ export default function BankingInviteFriends({
         }
         setSubmitValue('');
         (function getGrayList() {
-          fetch('https://api3blockserver.herokuapp.com/user/gray/system/3block/getAll', {
+          fetch(process.env.REACT_APP_API_URL + '/user/gray/system/3block/getAll', {
             method: 'GET',
             headers: { 'Content-Type': 'application/json' },
           })
@@ -115,7 +115,7 @@ export default function BankingInviteFriends({
   }
 
   function callAPICheck18(url) {
-    fetch('https://api3blockserver.herokuapp.com/api/3block/system/is18Plus', {
+    fetch(process.env.REACT_APP_API_URL + '/api/3block/system/is18Plus', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({

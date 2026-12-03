@@ -2,13 +2,13 @@ import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 
 const firebaseConfig = {
-  apiKey: 'REDACTED_GOOGLE_API_KEY',
-  authDomain: 'react-login-3block.firebaseapp.com',
-  projectId: 'react-login-3block',
-  storageBucket: 'react-login-3block.appspot.com',
-  messagingSenderId: '245069606140',
-  appId: '1:245069606140:web:5db28efa6869dcfb0a3b79',
-  measurementId: 'G-EEGTK5P97P',
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
+  authDomain: process.env.REACT_APP_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.REACT_APP_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.REACT_APP_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.REACT_APP_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.REACT_APP_FIREBASE_APPID,
+  measurementId: process.env.REACT_APP_FIREBASE_MEASUREMENT_ID,
 };
 
 const app = initializeApp(firebaseConfig);

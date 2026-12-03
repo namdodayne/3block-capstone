@@ -66,7 +66,7 @@ export default function RegisterForm() {
         setIsSubmittings(false);
         navigate('/auth/login');
         enqueueSnackbar('Register Successfully', { variant: 'success' });
-        fetch('https://api3blockserver.herokuapp.com/user/gray/system/3block/postName', {
+        fetch(process.env.REACT_APP_API_URL + '/user/gray/system/3block/postName', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -106,7 +106,7 @@ export default function RegisterForm() {
     // setIsSubmittings(false);
     // setErrorsNe(err);
 
-    fetch('https://api3blockserver.herokuapp.com/user/gray/system/3block/postName', {
+    fetch(process.env.REACT_APP_API_URL + '/user/gray/system/3block/postName', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({

@@ -235,7 +235,7 @@ var google = {
   report: 'https://urlscan.io/result/769e46f1-2c9f-4423-81b7-90e93225b07a/',
 };
 function getURLScanList() {
-  fetch('https://api3blockserver.herokuapp.com/api/3block/system/GetAllURLScan', {
+  fetch(process.env.REACT_APP_API_URL + '/api/3block/system/GetAllURLScan', {
     method: 'GET',
     headers: { 'Content-Type': 'application/json' },
   })

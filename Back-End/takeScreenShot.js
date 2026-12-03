@@ -1,3 +1,8 @@
+// Safety: opens a real browser on the target URL. Opt in explicitly.
+if (process.env.ENABLE_SCREENSHOT !== "true") {
+    console.log("Screenshot disabled. Set ENABLE_SCREENSHOT=true to run it.");
+    process.exit(0);
+}
 const puppeteer = require("puppeteer");
 
 (async (domain = "https://3block.systems/dashboard/app") => {

@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+secrets.json
+.DS_Store
+build/
+.firebase/

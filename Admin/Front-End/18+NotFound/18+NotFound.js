@@ -13,7 +13,7 @@ function show(number) {
         .getElementById("RefreshButton")
         .setAttribute("class", "fa fa-spinner fa-pulse fa-3x fa-fw");
     fetch(
-        "https://admin3blockapi.herokuapp.com/api/3block/system/getNotFound18",
+        window.API_URL + "/api/3block/system/getNotFound18",
         {
             method: "GET",
             headers: {
@@ -160,7 +160,7 @@ function searchurl(number) {
     state.page = number;
     // document.getElementById('RefreshButton').setAttribute("class", "fa fa-spinner fa-pulse fa-3x fa-fw")
     fetch(
-        "https://admin3blockapi.herokuapp.com/api/3block/system/getNotFound18",
+        window.API_URL + "/api/3block/system/getNotFound18",
         {
             method: "GET",
             headers: {
@@ -323,7 +323,7 @@ function addURL() {
         newurl = domain(newurl);
         // API Create New URL
         fetch(
-            "https://admin3blockapi.herokuapp.com/api/3block/system/postNotFound18",
+            window.API_URL + "/api/3block/system/postNotFound18",
             {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
@@ -353,7 +353,7 @@ function deleted(urldestroy) {
     );
     if (result) {
         fetch(
-            "https://admin3blockapi.herokuapp.com/api/3block/system/deleteNotFound18",
+            window.API_URL + "/api/3block/system/deleteNotFound18",
             {
                 method: "DELETE",
                 headers: { "Content-Type": "application/json" },
@@ -374,7 +374,7 @@ function deletedSearch(urldestroy) {
     );
     if (result) {
         fetch(
-            "https://admin3blockapi.herokuapp.com/api/3block/system/deleteNotFound18",
+            window.API_URL + "/api/3block/system/deleteNotFound18",
             {
                 method: "DELETE",
                 headers: { "Content-Type": "application/json" },

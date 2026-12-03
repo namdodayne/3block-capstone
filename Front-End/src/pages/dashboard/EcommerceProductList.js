@@ -294,7 +294,7 @@ export default function EcommerceProductList() {
   );
 }
 function getWhiteList() {
-  fetch('https://api3blockserver.herokuapp.com/db/api/system/3block/getAllWhitePublic', {
+  fetch(process.env.REACT_APP_API_URL + '/db/api/system/3block/getAllWhitePublic', {
     method: 'GET',
     headers: { 'Content-Type': 'application/json' },
   })

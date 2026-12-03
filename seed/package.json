@@ -1,0 +1,6 @@
+{
+  "name": "3block-seed",
+  "private": true,
+  "scripts": { "start": "node seed.js" },
+  "dependencies": { "bcryptjs": "^2.4.3", "mongodb": "^4.17.2" }
+}

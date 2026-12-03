@@ -32,7 +32,7 @@ export default function ProductListToolbar({ numSelected, filterName, onFilterNa
   const [isLoading, setIsLoading] = useState(false);
   function getWhiteList() {
     setIsLoading(true);
-    fetch('https://api3blockserver.herokuapp.com/db/api/system/3block/getAllWhitePublic', {
+    fetch(process.env.REACT_APP_API_URL + '/db/api/system/3block/getAllWhitePublic', {
       method: 'GET',
       headers: { 'Content-Type': 'application/json' },
     })
