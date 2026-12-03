@@ -1,10 +1,8 @@
 # syntax=docker/dockerfile:1
 FROM node:24.11-alpine AS deps
 WORKDIR /app
-# Screenshot feature is opt-in only; never download Chromium.
-ENV PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true PUPPETEER_SKIP_DOWNLOAD=true
 COPY package.json package-lock.json ./
-RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force
+RUN npm ci --omit=dev --omit=optional --ignore-scripts && npm cache clean --force
 
 FROM node:24.11-alpine
 WORKDIR /app
