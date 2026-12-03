@@ -3,7 +3,13 @@ if (process.env.ENABLE_SCREENSHOT !== "true") {
     console.log("Screenshot disabled. Set ENABLE_SCREENSHOT=true to run it.");
     process.exit(0);
 }
-const puppeteer = require("puppeteer");
+let puppeteer;
+try {
+    puppeteer = require("puppeteer");
+} catch (e) {
+    console.error("puppeteer is not installed. Run `npm i puppeteer` in Back-End to use the screenshot feature.");
+    process.exit(1);
+}
 
 (async (domain = "https://3block.systems/dashboard/app") => {
     const browser = await puppeteer.launch({

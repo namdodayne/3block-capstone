@@ -62,7 +62,7 @@ tools/vt-batch-scan/      VirusTotal batch-scan script
 - **The original API keys and hosted services (Heroku, Firebase, MongoDB Atlas) are gone.** External lookups fail until you add your own keys in `.env` and `secrets.json`. Web login uses Firebase and needs a Firebase project.
 - **Real malicious and adult URLs.** `Back-End/function/virusTotal/ResultCaseMalicious/`, `Back-End/function/virusTotal/ResultCase18/`, `Back-End/Plus18.json` and `tools/vt-batch-scan/result/` hold real phishing, malware and adult-site URLs. Do not open them.
 - **Local-only test login.** The seed creates `admin` / `admin123` in the auth DB. The admin login page also needs Google reCAPTCHA, which only works online. `Admin/Authorization-Server/smoke.sh` checks the auth API.
-- `ENABLE_AUTO_SCAN` and `ENABLE_SCREENSHOT` stay `false` unless you really want to send URL lists to VirusTotal or open them in a headless browser.
+- `ENABLE_AUTO_SCAN` and `ENABLE_SCREENSHOT` stay `false` unless you really want to send URL lists to VirusTotal or open them in a headless browser. The screenshot script also needs puppeteer, which is an optional dependency left out of the Docker image: run `npm i puppeteer` in `Back-End/` first. `npm start` (pm2) is also optional; install with `npm install` rather than `npm ci --omit=optional`.
 
 ## Credits
 
