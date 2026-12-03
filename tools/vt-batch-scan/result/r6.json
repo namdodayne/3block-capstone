@@ -1,0 +1,3036 @@
+[
+    {
+        "url": "http://amcamon.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Đăng nhập",
+        "categories": [
+            "hosted business applications",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://amm666.co/",
+        "level": "high",
+        "result": {
+            "clean": "82.80",
+            "unrated": "9.68",
+            "malicious": "3.23",
+            "phishing": "3.23",
+            "malware": "1.08"
+        },
+        "detail": {
+            "CRDF": "malicious",
+            "Fortinet": "phishing",
+            "Lionic": "phishing",
+            "CyRadar": "malicious",
+            "Chong Lua Dao": "malicious",
+            "G-Data": "malware",
+            "Forcepoint ThreatSeeker": "phishing"
+        },
+        "categories": [
+            "phishing and other frauds"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://amsamon.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.02",
+            "unrated": "12.90",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "没有找到站点",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://amtcoin.xyz/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "10.75",
+            "malicious": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "Please Wait... | Cloudflare",
+        "categories": [
+            "elevated exposure",
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://amunde.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://amvamon.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "没有找到站点",
+        "categories": [
+            "hosted business applications",
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://amwamon.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "没有找到站点",
+        "categories": [
+            "hosted business applications"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://animalworld.pro/",
+        "level": "low",
+        "result": {
+            "clean": "89.13",
+            "unrated": "9.78",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://anola.io/",
+        "level": "low",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "title": "Just a moment...",
+        "categories": [
+            "financial data and services",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://antares.trade/",
+        "level": "medium",
+        "result": {
+            "clean": "87.10",
+            "unrated": "10.75",
+            "malicious": "2.15"
+        },
+        "detail": {
+            "CRDF": "malicious",
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Attention Required! | Cloudflare",
+        "categories": [
+            "financial data and services",
+            "media sharing",
+            "business"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://antares5.trade/",
+        "level": "low",
+        "result": {
+            "clean": "91.01",
+            "unrated": "8.99"
+        },
+        "detail": {},
+        "title": "Antares, a new-generation investment marketplace. Up to 2% daily returns",
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://antarestrade.net/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://antarestrade.world/",
+        "level": "low",
+        "result": {
+            "clean": "90.91",
+            "unrated": "9.09"
+        },
+        "detail": {},
+        "title": "Become a partner | antarestrade.world",
+        "categories": [
+            "online brokerage and trading",
+            "financial"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://antfinancial.space/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Đăng nhập",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://anto365.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Anto365",
+        "categories": [
+            "media sharing",
+            "parked"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://ants-vn.com/",
+        "level": "medium",
+        "result": {
+            "clean": "86.02",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Đăng nhập",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://anygamesearch.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.64",
+            "unrated": "12.36"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://anhem888.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "AE888 - Venus casino | Nhà Cái Uy Tín Số 1️⃣ Việt Nam",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aoe79.club/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Thiên đường AOE | AOE79.Club",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aoption.net/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Aoption",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://apenftglobal.com/",
+        "level": "low",
+        "result": {
+            "clean": "89.13",
+            "unrated": "9.78",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Apenft Global",
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://apexbitfx.com/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "ApexBitFx",
+        "categories": [
+            "online brokerage and trading"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://apimomo.xyz/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "9.68",
+            "malicious": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "Cho thuê API nạp tiền MOMO nhanh - tự động - giá rẻ",
+        "categories": [
+            "elevated exposure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://apolloniex.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Apolloniex - USDⓈ-M Futures",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://appcloud-center.com/",
+        "level": "low",
+        "result": {
+            "clean": "91.95",
+            "unrated": "8.05"
+        },
+        "detail": {},
+        "title": "Login",
+        "categories": [
+            "hosted business applications",
+            "Business and Economy",
+            "misc"
+        ],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://appfly.pro/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Free Mobile Game | appfly.pro",
+        "categories": [
+            "games",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://appleville.live/",
+        "level": "high",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malware"
+        },
+        "title": "Appleville Live | Appleville",
+        "categories": [
+            "Entertainment"
+        ],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://apple-vn.shop/",
+        "level": "low",
+        "result": {
+            "clean": "86.02",
+            "unrated": "12.90",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Access denied | apple-vn.shop used Cloudflare to restrict access",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://apps878.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "赛心云APP分发平台",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://apteka-money.ru/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "business and economy"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aquagoat.xyz/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "10.75",
+            "malicious": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "categories": [
+            "elevated exposure",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aquank.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.02",
+            "unrated": "12.90",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://araya.ltd/",
+        "level": "low",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "title": "araya.ltd | 522: Connection timed out",
+        "categories": [
+            "financial data and services",
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://arbazzz.cc/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "suspicious": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "Chong Lua Dao": "suspicious",
+            "Forcepoint ThreatSeeker": "malicious",
+            "ESET": "malware"
+        },
+        "title": "arbazzz.cc",
+        "categories": [
+            "suspicious content",
+            "media sharing",
+            "Parked Site"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://arbis.cc/",
+        "level": "low",
+        "result": {
+            "clean": "90.80",
+            "unrated": "8.05",
+            "malicious": "1.15"
+        },
+        "detail": {
+            "Forcepoint ThreatSeeker": "malicious"
+        },
+        "title": "Arbis Cryptocurrency Arbitrage Platform",
+        "categories": [
+            "suspicious content",
+            "Computer and Internet Info"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://arecaswap.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Areca Swap",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://arenacsn88.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aresbo.biz/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aresbo.com/",
+        "level": "low",
+        "result": {
+            "clean": "90.91",
+            "unrated": "9.09"
+        },
+        "detail": {},
+        "title": "Aresbo",
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://armex.ltd/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "armex.ltd | 522: Connection timed out",
+        "categories": [
+            "hosted business applications",
+            "financial services",
+            "business"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://asia57.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.64",
+            "unrated": "12.36"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://asiarchv.click/",
+        "level": "high",
+        "result": {
+            "clean": "85.87",
+            "unrated": "13.04",
+            "malware": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malware"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://asxmarkets.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "ASX MARKETS",
+        "categories": [
+            "financial data and services",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://atbitforex.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://atommarkets.com.vn/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "ATOM Markets - Nhà Giao Dịch Trực Tuyến Chuyên Nghiệp",
+        "categories": [
+            "financial data and services",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://atspace.eu/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "title": "Free Web Hosting for Life, Free Domains, Easy Website Builder",
+        "categories": [
+            "web hosting",
+            "mobile communications",
+            "computersandsoftware"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://aukvideo.xyz/",
+        "level": "medium",
+        "result": {
+            "clean": "86.02",
+            "unrated": "9.68",
+            "suspicious": "2.15",
+            "phishing": "1.08",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "alphaMountain.ai": "suspicious",
+            "Avira": "phishing",
+            "Chong Lua Dao": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "We pay to watch the video",
+        "categories": [
+            "elevated exposure",
+            "Suspicious"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://aura4.finance/",
+        "level": "low",
+        "result": {
+            "clean": "91.01",
+            "unrated": "8.99"
+        },
+        "detail": {},
+        "title": "Aura 4 Finance LTD",
+        "categories": [
+            "financial data and services"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autocltx.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autocltx.me/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "MiniGame MoMo Tự Động 24/7",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autochanle.me/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autofastcoin.com/",
+        "level": "low",
+        "result": {
+            "clean": "91.67",
+            "unrated": "8.33"
+        },
+        "detail": {},
+        "title": "Home | Auto Fast Coin - Fast earn bitcoin, dogecoin, litecoin, ethereum! Sign up now and start earning.",
+        "categories": [
+            "financial data and services",
+            "misc"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autofb247.vn/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Index of /",
+        "categories": [
+            "hosted business applications",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autofb78.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Default Website Page",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autogame24h.com/",
+        "level": "high",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malware"
+        },
+        "title": "hack game online miến phí",
+        "categories": [
+            "games"
+        ],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://autolikesub48.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.02",
+            "unrated": "12.90",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Access denied | autolikesub48.com used Cloudflare to restrict access",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autosub206.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Access denied | autosub206.com used Cloudflare to restrict access",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://autotaixiu.me/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "MiniGame MoMo Tự Động 24/7",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://auth-hotrogarena-vn.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "title": "Trung Tâm Hỗ Trợ Khách Hàng Garena Việt Nam",
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://aw8.vip/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Game Đánh Bài Đổi Thưởng BOM TẤN Uy Tín Nhất",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://axacu.cn/",
+        "level": "low",
+        "result": {
+            "clean": "86.52",
+            "unrated": "12.36",
+            "phishing": "1.12"
+        },
+        "detail": {
+            "Fortinet": "phishing"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://axs-news.com/",
+        "level": "high",
+        "result": {
+            "clean": "83.15",
+            "unrated": "10.11",
+            "malware": "1.12",
+            "malicious": "3.37",
+            "phishing": "2.25"
+        },
+        "detail": {
+            "Sophos": "malware",
+            "CRDF": "malicious",
+            "CyRadar": "malicious",
+            "Avira": "phishing",
+            "Forcepoint ThreatSeeker": "phishing",
+            "Bfore.Ai PreCrime": "malicious"
+        },
+        "title": "Axie Infinity 100,000,000 SLP Airdrop! – Medium",
+        "categories": [
+            "phishing and other frauds",
+            "malware repository, spyware and malware"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://ayuwage.com/",
+        "level": "low",
+        "result": {
+            "clean": "89.39",
+            "unrated": "10.61"
+        },
+        "detail": {},
+        "categories": [
+            "business and economy",
+            "education"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b24-mining.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b29.bet/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "B29.BET | Cổng game uy tín lâu đời số 1 Việt Nam",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b52.club/",
+        "level": "low",
+        "result": {
+            "clean": "89.02",
+            "unrated": "10.98"
+        },
+        "detail": {},
+        "title": "B52 Club Đại chiến game bắn súng, bắn máy bay hay top 1 VN",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b99.vn/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "malware": "1.08",
+            "malicious": "2.15"
+        },
+        "detail": {
+            "Fortinet": "malware",
+            "CyRadar": "malicious",
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "G66",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bachhoagame.com/",
+        "level": "low",
+        "result": {
+            "clean": "89.02",
+            "unrated": "10.98"
+        },
+        "detail": {},
+        "title": "Bách Hóa Game - Trang tin tức game hàng đầu hiện nay",
+        "categories": [
+            "games",
+            "media sharing"
+        ],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://baito.vin/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Cocos Creator | BAITO",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bambooairlines.com.vn/",
+        "level": "low",
+        "result": {
+            "clean": "88.73",
+            "unrated": "11.27"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Gia mao lua dao"
+    },
+    {
+        "url": "http://bankgame.online/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "LỘC 100K KHI ĐĂNG KÝ",
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://b-anking.com/",
+        "level": "high",
+        "result": {
+            "clean": "83.87",
+            "unrated": "11.83",
+            "malicious": "3.23",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "CRDF": "malicious",
+            "Chong Lua Dao": "malicious",
+            "Forcepoint ThreatSeeker": "phishing",
+            "Bfore.Ai PreCrime": "malicious"
+        },
+        "categories": [
+            "phishing and other frauds",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bankvn1s.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Hệ Thống Quay Tiền Mặt Được Tài Trợ Bởi Các Ngân Hàng Tại Việt Nam  - bankvn1s.com",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bantin60s.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.88",
+            "unrated": "12.12"
+        },
+        "detail": {},
+        "categories": [
+            "uncategorized"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://bantin60s.net/",
+        "level": "low",
+        "result": {
+            "clean": "86.57",
+            "unrated": "13.43"
+        },
+        "detail": {},
+        "categories": [
+            "uncategorized"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://bantingiaothong.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "title": "Bản Tin Giao Thông - Giao Thông Mỗi Ngày",
+        "categories": [
+            "news and media",
+            "unknown"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://banthegarena.net/",
+        "level": "low",
+        "result": {
+            "clean": "88.89",
+            "unrated": "11.11"
+        },
+        "detail": {},
+        "title": "Mua Thẻ Garena Giá Rẻ | Đổi Thẻ Từ Thẻ Cào Điện Thoại",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://baochinhthong.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "title": "Báo Chính Thống - Một trang web mới sử dụng WordPress",
+        "categories": [],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://baohanhdienmayxanh.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "TRUNG TÂM BẢO HÀNH ĐIỆN MÁY XANH",
+        "categories": [
+            "business and economy",
+            "software-hardware"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://baohay60s.com/",
+        "level": "low",
+        "result": {
+            "clean": "89.02",
+            "unrated": "10.98"
+        },
+        "detail": {},
+        "title": "Báo Hay 60s - Cập nhật Tin tức | Tin nhanh | Tin nóng nhất trong ngày",
+        "categories": [],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://baohiemxahoivn.xyz/",
+        "level": "high",
+        "result": {
+            "clean": "83.87",
+            "unrated": "10.75",
+            "phishing": "2.15",
+            "malicious": "2.15",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "alphaMountain.ai": "phishing",
+            "CyRadar": "malicious",
+            "Webroot": "malicious",
+            "Chong Lua Dao": "phishing",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "Your website has been disabled",
+        "categories": [
+            "elevated exposure",
+            "Phishing and Other Frauds",
+            "media sharing",
+            "Phishing"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://baominh.tech/",
+        "level": "high",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malware"
+        },
+        "title": "Bảo Minh Technology - Blog công nghệ và chia sẽ phần mềm miễn phí",
+        "categories": [
+            "blogs and personal sites",
+            "media sharing"
+        ],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://baouytin.com/",
+        "level": "low",
+        "result": {
+            "clean": "91.01",
+            "unrated": "8.99"
+        },
+        "detail": {},
+        "title": "Báo Uy Tín - Cập nhật tin tức uy tín",
+        "categories": [
+            "news and media"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://bargainbuyy.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://barwaaqoo.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://baselmarkets.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Basel Markets - Globally Regulated Multi-Asset Trading Platform",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bastardsofbodom.com/",
+        "level": "high",
+        "result": {
+            "clean": "78.49",
+            "unrated": "11.83",
+            "malicious": "3.23",
+            "phishing": "6.45"
+        },
+        "detail": {
+            "AlienVault": "malicious",
+            "Sophos": "phishing",
+            "CRDF": "malicious",
+            "Fortinet": "phishing",
+            "Google Safebrowsing": "phishing",
+            "CyRadar": "malicious",
+            "Avira": "phishing",
+            "BitDefender": "phishing",
+            "ESET": "phishing"
+        },
+        "title": "Site not found",
+        "categories": [
+            "phishing and fraud",
+            "unknown",
+            "parked"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bblive.vip/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "adult content"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://beecredit-vn.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "financial data and services"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://beforeall.club/",
+        "level": "high",
+        "result": {
+            "clean": "80.90",
+            "unrated": "8.99",
+            "phishing": "3.37",
+            "malicious": "5.62",
+            "malware": "1.12"
+        },
+        "detail": {
+            "Sophos": "phishing",
+            "Fortinet": "phishing",
+            "ADMINUSLabs": "malicious",
+            "CyRadar": "malicious",
+            "Emsisoft": "phishing",
+            "Webroot": "malicious",
+            "Kaspersky": "malware",
+            "Netcraft": "malicious",
+            "Forcepoint ThreatSeeker": "malicious"
+        },
+        "categories": [
+            "malicious web sites",
+            "illegal phishing, phishing and fraud",
+            "Phishing and Other Frauds"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bestwnnrsp.click/",
+        "level": "low",
+        "result": {
+            "clean": "87.64",
+            "unrated": "12.36"
+        },
+        "detail": {},
+        "categories": [
+            "newly registered websites",
+            "unknown"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bet20.top/",
+        "level": "low",
+        "result": {
+            "clean": "88.06",
+            "unrated": "11.94"
+        },
+        "detail": {},
+        "categories": [
+            "uncategorized"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bet68vn.net/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Kubet – Link đăng ký đăng nhập Kubet chính thức",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bet88.co/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "BET88 - Link vào 188BET - Nhà cái 188bet.com uy tín Châu Á - BET88",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bet88.info/",
+        "level": "high",
+        "result": {
+            "clean": "87.88",
+            "unrated": "10.61",
+            "malware": "1.52"
+        },
+        "detail": {
+            "Avira": "malware"
+        },
+        "categories": [
+            "streaming media",
+            "business"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://betvisa.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.50",
+            "unrated": "12.50"
+        },
+        "detail": {},
+        "categories": [
+            "not recommended site",
+            "uncategorized",
+            "parked"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://bhtwin.com/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Bhtcasino - Top Live Casino - SportBook - Lottery Accepted 30+ Cryptocurrencies & Bank Transfer",
+        "categories": [
+            "gambling"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bhxhtunguyen.vn/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Bảo Hiểm Xã Hội Tự Nguyện",
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bidddvsmart.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "phishing": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "categories": [
+            "newly registered websites",
+            "unknown"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://biddvsmort.com/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "10.75",
+            "malware": "1.08",
+            "malicious": "1.08",
+            "phishing": "2.15"
+        },
+        "detail": {
+            "Sophos": "malware",
+            "CyRadar": "malicious",
+            "Avira": "phishing",
+            "Chong Lua Dao": "phishing"
+        },
+        "categories": [
+            "newly registered websites",
+            "spyware and malware"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://biddvsmrt.vip/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "phishing": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bidv.me/",
+        "level": "medium",
+        "result": {
+            "clean": "87.10",
+            "unrated": "10.75",
+            "phishing": "2.15"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing",
+            "Kaspersky": "phishing"
+        },
+        "title": "Default Web Site Page",
+        "categories": [
+            "newly registered websites",
+            "hosted personal pages"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bidv.xyz/",
+        "level": "medium",
+        "result": {
+            "clean": "86.96",
+            "unrated": "9.78",
+            "phishing": "2.17",
+            "suspicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing",
+            "Kaspersky": "phishing",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "categories": [
+            "elevated exposure"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bidvsmat.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bidvsmort.com/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "10.75",
+            "malware": "1.08",
+            "malicious": "1.08",
+            "phishing": "2.15"
+        },
+        "detail": {
+            "Sophos": "malware",
+            "CyRadar": "malicious",
+            "Avira": "phishing",
+            "Chong Lua Dao": "phishing"
+        },
+        "categories": [
+            "newly registered websites",
+            "spyware and malware"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://biendongvn.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.02",
+            "unrated": "12.90",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "403 Forbidden",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bigcobra.net/",
+        "level": "low",
+        "result": {
+            "clean": "90.00",
+            "unrated": "10.00"
+        },
+        "detail": {},
+        "title": "403 Forbidden",
+        "categories": [],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://biidvd.top/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://biidvt.top/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bikkex.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.91",
+            "unrated": "12.09"
+        },
+        "detail": {},
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bikon.xyz/",
+        "level": "high",
+        "result": {
+            "clean": "81.72",
+            "unrated": "9.68",
+            "phishing": "4.30",
+            "malicious": "3.23",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Sophos": "phishing",
+            "CRDF": "malicious",
+            "Fortinet": "phishing",
+            "Lionic": "phishing",
+            "CyRadar": "malicious",
+            "Chong Lua Dao": "malicious",
+            "Kaspersky": "phishing",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "categories": [
+            "elevated exposure",
+            "phishing and fraud"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://binaboney.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Binaboney - Smart trading on financial markets",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://binanex.life/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://binanex.net/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "binanex.net | 522: Connection timed out",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://binanex.org/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Binanex.org",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://binanex.vn/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Binanex - Đăng nhập, đăng ký Binanex Việt Nam miễn phí",
+        "categories": [
+            "business and economy",
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://binanexx.net/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "TINOHOST",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://binomo-investment.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.64",
+            "unrated": "11.24",
+            "suspicious": "1.12"
+        },
+        "detail": {
+            "Quttera": "suspicious"
+        },
+        "title": "Binomo",
+        "categories": [
+            "financial services"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://binomo-webtrade.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "title": "Binomo",
+        "categories": [
+            "financial services"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://binggo2018.com/",
+        "level": "low",
+        "result": {
+            "clean": "89.13",
+            "unrated": "9.78",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://binh88.club/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "binh88.club | 521: Web server is down",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bionic-code.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.36",
+            "unrated": "13.64"
+        },
+        "detail": {},
+        "categories": [
+            "uncategorized",
+            "parked"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bioptions.io/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "BIOPTIONS.IO",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bitcacao.net/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Bitcacao",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bitcoindefi.asia/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Bitcoin DeFi",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bitcoindefigroup.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Bitcoin DeFi",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bitcoinship.net/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Home",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bitconnect.co/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "Crypto & Bitcoin Robots Trading Platforms Reviews ⋆ BitConnect",
+        "categories": [
+            "financial data and services",
+            "Finance",
+            "onlineshop"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bitfinex.com/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Bitfinex | Cryptocurrency Exchange | Bitcoin Trading | Futures Trading | Margin Trading",
+        "categories": [
+            "information technology",
+            "financial services",
+            "Finance",
+            "financial"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bitono.club/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Bitono",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bitono.pro/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bitono.store/",
+        "level": "low",
+        "result": {
+            "clean": "89.13",
+            "unrated": "9.78",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Bitono.io",
+        "categories": [
+            "shopping"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bitonos.io/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bithumb.icu/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "10.75",
+            "malicious": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "categories": [
+            "elevated exposure",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bizbitsg.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bk8.live/",
+        "level": "low",
+        "result": {
+            "clean": "85.92",
+            "unrated": "14.08"
+        },
+        "detail": {},
+        "title": "Sports Expert with the best tricks and promotion",
+        "categories": [],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://bk8vietnam.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.64",
+            "unrated": "12.36"
+        },
+        "detail": {},
+        "title": "BK8 | BK8 Nhà Cái Uy Tín Và Lớn Nhất Chấu Á!",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bk8vip.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "suspicious"
+        },
+        "categories": [
+            "gambling",
+            "gambling",
+            "media sharing"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://bk8vn.vip/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "BK8 | BK8 Nhà Cái Uy Tín Và Lớn Nhất Chấu Á!",
+        "categories": [
+            "gambling",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bkcoin.name/",
+        "level": "medium",
+        "result": {
+            "clean": "84.95",
+            "unrated": "12.90",
+            "spam": "1.08",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Fortinet": "spam",
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bl81ljwr5o.net/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "登录",
+        "categories": [
+            "hosted business applications",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://blaow.pro/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "suspicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "alphaMountain.ai": "suspicious",
+            "Chong Lua Dao": "malware"
+        },
+        "categories": [
+            "Entertainment, Games, Suspicious",
+            "media sharing",
+            "misc"
+        ],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://blgmarket.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "blgmarket.com",
+        "categories": [
+            "financial data and services",
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://blogkienthuc.net/",
+        "level": "low",
+        "result": {
+            "clean": "89.87",
+            "unrated": "10.13"
+        },
+        "detail": {},
+        "title": "Blog Kiến Thức - Chia sẻ Kiến Thức - Kết Nối Ước Mơ",
+        "categories": [
+            "application and software download",
+            "media sharing"
+        ],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://blogkinhdoanh2018.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://blognhacai.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.36",
+            "unrated": "13.64"
+        },
+        "detail": {},
+        "categories": [
+            "uncategorized"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://blovideo.xyz/",
+        "level": "high",
+        "result": {
+            "clean": "81.72",
+            "unrated": "10.75",
+            "phishing": "3.23",
+            "malicious": "2.15",
+            "suspicious": "2.15"
+        },
+        "detail": {
+            "Sophos": "phishing",
+            "CRDF": "malicious",
+            "Fortinet": "phishing",
+            "Chong Lua Dao": "malicious",
+            "Kaspersky": "phishing",
+            "Forcepoint ThreatSeeker": "suspicious",
+            "ESET": "suspicious"
+        },
+        "title": "blovideo.xyz",
+        "categories": [
+            "not recommended site",
+            "elevated exposure",
+            "phishing and fraud",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bmovipg.com/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bnb-stake.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "BNB Stake - Stake BNB and Earn Daily 4.5-7.8% ROI",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bni-invest.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "bni-invest.com",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bnhmn.icu/",
+        "level": "low",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bobatrading.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "title": "bobatrading.com",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bodazhengtai.co/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Expired - domain expired",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bom79.club/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Game Bom79 - Chơi Đánh Bài Đổi Thưởng Online 2021",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bom86.club/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bomovn.icu/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bong90.club/",
+        "level": "low",
+        "result": {
+            "clean": "87.34",
+            "unrated": "12.66"
+        },
+        "detail": {},
+        "title": "Bong90 Nhà Cái Cá Cược Bóng Đá và Casino Trực Tuyến Uy Tín Nhất Châu Á",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://bongda77.net/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bongdafi88.com/",
+        "level": "medium",
+        "result": {
+            "clean": "88.17",
+            "unrated": "9.68",
+            "phishing": "1.08",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Fi88 - Trang cá cược bóng đá uy tín - Web cá độ thể thao",
+        "categories": [
+            "gambling"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://boombook.us/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Ebook Library:Unlimited Books, Audiobooks, MAGAZINES AND MORE!",
+        "categories": [
+            "media sharing",
+            "misc"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bop.vin/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "bop.vin",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bosschanle.net/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "gambling"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bossmomo.club/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Chẵn lẻ Momo | Trang chủ",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bosswallet.io/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "BossWallet",
+        "categories": [
+            "financial data and services",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://brettch6e.com/",
+        "level": "high",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malware": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malware"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://btc-go.com/",
+        "level": "low",
+        "result": {
+            "clean": "90.00",
+            "unrated": "10.00"
+        },
+        "detail": {},
+        "title": "BTC-GO LTD",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://btcrocket.net/",
+        "level": "high",
+        "result": {
+            "clean": "87.10",
+            "unrated": "9.68",
+            "malware": "1.08",
+            "suspicious": "2.15"
+        },
+        "detail": {
+            "Comodo Valkyrie Verdict": "malware",
+            "Quttera": "suspicious",
+            "alphaMountain.ai": "suspicious"
+        },
+        "title": "BTCRocket - Bitcoin Faucet, Win Free Bitcoins every 15 minutes!",
+        "categories": [
+            "financial data and services",
+            "Business/Economy, Suspicious"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://btcsmk.com/",
+        "level": "low",
+        "result": {
+            "clean": "88.04",
+            "unrated": "10.87",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bufflike.com.vn/",
+        "level": "low",
+        "result": {
+            "clean": "86.52",
+            "unrated": "13.48"
+        },
+        "detail": {},
+        "title": "Đăng nhập",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://buildrightbuilders.com/",
+        "level": "low",
+        "result": {
+            "clean": "85.92",
+            "unrated": "14.08"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://bullet-coin.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "bullet-coin.com - Highest Paying Company",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bullzap.top/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "bullzap.top",
+        "categories": [
+            "not recommended site",
+            "business and economy",
+            "unknown",
+            "Unrated"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://bum79.vin/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "suspicious"
+        },
+        "title": "Loading...",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://c1club.net/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "C1club",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://c888bet.com/",
+        "level": "low",
+        "result": {
+            "clean": "87.10",
+            "unrated": "11.83",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://cacbroker.com.vn/",
+        "level": "medium",
+        "result": {
+            "clean": "86.02",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "malicious": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Trang chủ",
+        "categories": [
+            "information technology",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://cack.vn/",
+        "level": "low",
+        "result": {
+            "clean": "89.39",
+            "unrated": "10.61"
+        },
+        "detail": {},
+        "categories": [
+            "games"
+        ],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://cachhackfb.com/",
+        "level": "low",
+        "result": {
+            "clean": "86.02",
+            "unrated": "12.90",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Chong Lua Dao": "phishing"
+        },
+        "title": "Hệ Thống Dịch Vụ Hack Facebook, Hack Zalo, Đọc Trộm Tin Nhắn Facebook Online Số 1 Việt Nam",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://cadoonline.org/",
+        "level": "low",
+        "result": {
+            "clean": "88.73",
+            "unrated": "11.27"
+        },
+        "detail": {},
+        "title": "[#1-› 10] Top Game bài đổi thưởng - Nhà cái Casino - Bóng đá Uy tín 2019 : CadoOnline",
+        "categories": [],
+        "Definition": "Noi dung xau"
+    },
+    {
+        "url": "http://cafegarenaff.com/",
+        "level": "high",
+        "result": {
+            "clean": "82.80",
+            "unrated": "11.83",
+            "malicious": "3.23",
+            "phishing": "2.15"
+        },
+        "detail": {
+            "CRDF": "malicious",
+            "Fortinet": "phishing",
+            "Lionic": "phishing",
+            "CyRadar": "malicious",
+            "Chong Lua Dao": "malicious"
+        },
+        "title": "Hội quán FreeFire",
+        "categories": [
+            "newly registered websites",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://calsyb888.club/",
+        "level": "low",
+        "result": {
+            "clean": "86.96",
+            "unrated": "11.96",
+            "malicious": "1.09"
+        },
+        "detail": {
+            "Chong Lua Dao": "malicious"
+        },
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    }
+]

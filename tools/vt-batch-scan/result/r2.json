@@ -1,0 +1,1889 @@
+[
+    {
+        "url": "http://04prok8.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "K8 - Trang chủ chính thức nhà cái K8 - Giải trí trực tuyến",
+        "categories": [
+            "gambling"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://0938020000thay.shop/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://0bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://0bong88.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://0mmlive.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.41",
+            "unrated": "10.59"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://10001mb.com/",
+        "level": "medium",
+        "result": {
+            "clean": "90.48",
+            "unrated": "7.14",
+            "phishing": "1.19",
+            "malicious": "1.19"
+        },
+        "detail": {
+            "Emsisoft": "phishing",
+            "Netcraft": "malicious"
+        },
+        "categories": [
+            "parked domain"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://10bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://10mmlive.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.59",
+            "unrated": "9.41"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://120015.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "120015.com | 522: Connection timed out",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://16hotlive.vip/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [],
+        "Definition": "Duong dan nguy hiem"
+    },
+    {
+        "url": "http://189553.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "403 Forbidden",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://189937.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "CORONA",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://189976.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "CORONA",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://192217.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "CORONA",
+        "categories": [
+            "parked"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://1bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://1g88.news/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://2021-lmht.gq/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "9.68",
+            "malicious": "2.15",
+            "phishing": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "CRDF": "malicious",
+            "Fortinet": "phishing",
+            "Webroot": "malicious",
+            "Forcepoint ThreatSeeker": "suspicious"
+        },
+        "title": "2021-lmht.gq",
+        "categories": [
+            "elevated exposure",
+            "Phishing and Other Frauds",
+            "Phishing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://2021-lmht.ml/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing"
+        },
+        "title": "2021-lmht.ml",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://2021-winners.com/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "title": "2021-winners.com | 522: Connection timed out",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://23nh.cn/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://23vnc.cn/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://2bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://333m88.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "M88",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://365ngaykiemtien.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "Welcome",
+        "categories": [
+            "information technology"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://388bet.us/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "Web chơi cá cược bóng đá, cá độ thể thao online số 1 Châu Á",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://3bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://3gviettel.vn/",
+        "level": "none",
+        "result": {
+            "clean": "89.55",
+            "unrated": "10.45"
+        },
+        "detail": {},
+        "categories": [
+            "information technology"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://4bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://4gmobifones.com/",
+        "level": "high",
+        "result": {
+            "malicious": "1.52",
+            "clean": "86.36",
+            "unrated": "10.61",
+            "malware": "1.52"
+        },
+        "detail": {
+            "CLEAN MX": "malicious",
+            "Yandex Safebrowsing": "malware"
+        },
+        "categories": [
+            "blogs and personal sites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://4-t.net/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "9.68",
+            "phishing": "2.15",
+            "malicious": "1.08",
+            "suspicious": "1.08"
+        },
+        "detail": {
+            "Sophos": "phishing",
+            "CRDF": "malicious",
+            "Fortinet": "phishing",
+            "alphaMountain.ai": "suspicious"
+        },
+        "title": "For Thinkers Blog - Content for Thinkers",
+        "categories": [
+            "shopping",
+            "phishing and fraud",
+            "Business/Economy, Suspicious"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://53838.com/",
+        "level": "none",
+        "result": {
+            "clean": "86.36",
+            "unrated": "13.64"
+        },
+        "detail": {},
+        "categories": [
+            "uncategorized",
+            "parked"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567a.live/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567aa.co/",
+        "level": "high",
+        "result": {
+            "clean": "87.10",
+            "unrated": "9.68",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567aa.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567b.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567bb.co/",
+        "level": "none",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567bb.live/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567c.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567cc.co/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567cc.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567d.live/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567dd.co/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567dd.live/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567e.live/",
+        "level": "none",
+        "result": {
+            "clean": "88.76",
+            "unrated": "11.24"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ee.co/",
+        "level": "none",
+        "result": {
+            "clean": "87.64",
+            "unrated": "12.36"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ee.live/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567f.live/",
+        "level": "high",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malware": "1.08"
+        },
+        "detail": {
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ff.co/",
+        "level": "none",
+        "result": {
+            "clean": "87.64",
+            "unrated": "12.36"
+        },
+        "detail": {},
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ff.live/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567g.live/",
+        "level": "high",
+        "result": {
+            "clean": "87.10",
+            "unrated": "10.75",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567gg.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567h.live/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure",
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567hh.co/",
+        "level": "none",
+        "result": {
+            "clean": "87.64",
+            "unrated": "12.36"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567hh.live/",
+        "level": "high",
+        "result": {
+            "clean": "87.10",
+            "unrated": "9.68",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567i.live/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ii.co/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ii.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567j.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567jj.co/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure",
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567jj.live/",
+        "level": "high",
+        "result": {
+            "clean": "87.10",
+            "unrated": "9.68",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567k.live/",
+        "level": "high",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malware": "1.08"
+        },
+        "detail": {
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567kk.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567l.live/",
+        "level": "high",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malware": "1.08"
+        },
+        "detail": {
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567live.cc/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "9.68",
+            "malicious": "3.23",
+            "phishing": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "CRDF": "malicious",
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware",
+            "Forcepoint ThreatSeeker": "malicious"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "suspicious content"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567live.me/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567live.net/",
+        "level": "high",
+        "result": {
+            "clean": "83.87",
+            "unrated": "10.75",
+            "malicious": "3.23",
+            "malware": "2.15"
+        },
+        "detail": {
+            "AlienVault": "malicious",
+            "CRDF": "malicious",
+            "Fortinet": "malware",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ll.co/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ll.live/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567m.live/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567mm.live/",
+        "level": "high",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "malware": "1.08"
+        },
+        "detail": {
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567n.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567nn.co/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567nn.live/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567o.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure",
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567oo.co/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567oo.live/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567p.live/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567pp.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567q.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567qq.live/",
+        "level": "high",
+        "result": {
+            "clean": "87.10",
+            "unrated": "9.68",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567r.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567rr.co/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567rr.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567s.live/",
+        "level": "high",
+        "result": {
+            "clean": "87.10",
+            "unrated": "9.68",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ss.co/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ss.live/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567t.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567tt.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567u.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "9.68",
+            "phishing": "1.08",
+            "suspicious": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "alphaMountain.ai": "suspicious",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure",
+            "Suspicious"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567uu.co/",
+        "level": "low",
+        "result": {
+            "clean": "88.17",
+            "unrated": "10.75",
+            "phishing": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567uu.live/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567v.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567vv.live/",
+        "level": "high",
+        "result": {
+            "clean": "89.25",
+            "unrated": "9.68",
+            "malware": "1.08"
+        },
+        "detail": {
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567w.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567ww.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure",
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567x.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567xx.co/",
+        "level": "high",
+        "result": {
+            "clean": "87.10",
+            "unrated": "9.68",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "sex"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567xx.live/",
+        "level": "high",
+        "result": {
+            "clean": "87.10",
+            "unrated": "9.68",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "web infrastructure"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567y.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567yy.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567z.live/",
+        "level": "high",
+        "result": {
+            "clean": "86.02",
+            "unrated": "10.75",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567zz.co/",
+        "level": "high",
+        "result": {
+            "clean": "84.95",
+            "unrated": "11.83",
+            "phishing": "1.08",
+            "malicious": "1.08",
+            "malware": "1.08"
+        },
+        "detail": {
+            "Fortinet": "phishing",
+            "CyRadar": "malicious",
+            "G-Data": "malware"
+        },
+        "title": "567LIVE",
+        "categories": [
+            "unknown"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://567zz.live/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "567LIVE",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://5bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://5ggsm.app/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "5ggsm.app - This website is for sale! - 5ggsm Resources and Information.",
+        "categories": [],
+        "Definition": "Lua lay thong tin"
+    },
+    {
+        "url": "http://69s7y.cn/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://6bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://77h.live/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://789game.live/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "Loading...",
+        "categories": [
+            "gambling/not recommended site",
+            "hosted business applications"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://789hay.live/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "789hay.live",
+        "categories": [
+            "not recommended site",
+            "information technology"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://7bblive.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.32",
+            "unrated": "9.68"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [
+            "information technology"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://84113vn.net/",
+        "level": "none",
+        "result": {
+            "clean": "88.64",
+            "unrated": "11.36"
+        },
+        "detail": {},
+        "title": "Cổng thông tin điện tử Bộ Công an",
+        "categories": [
+            "newly registered websites",
+            "unknown"
+        ],
+        "Definition": "Gia mao lua dao"
+    },
+    {
+        "url": "http://868sbet.com/",
+        "level": "none",
+        "result": {
+            "clean": "90.59",
+            "unrated": "9.41"
+        },
+        "detail": {},
+        "title": "V868 SPORT – Just another WordPress site",
+        "categories": [
+            "newly registered websites"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://888b.in/",
+        "level": "none",
+        "result": {
+            "clean": "88.17",
+            "unrated": "11.83"
+        },
+        "detail": {},
+        "title": "888b - Best for Bet | Nhà cái casino tổng hợp thể thao, bóng đá, game bài, xổ số hàng đầu",
+        "categories": [
+            "media sharing"
+        ],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://88betpro.com/",
+        "level": "none",
+        "result": {
+            "clean": "88.75",
+            "unrated": "11.25"
+        },
+        "detail": {},
+        "title": "188BET – Link vào 188bet mới nhất 2020 tại 88betpro.com",
+        "categories": [],
+        "Definition": "Lua dao"
+    },
+    {
+        "url": "http://88h.live/",
+        "level": "none",
+        "result": {
+            "clean": "89.25",
+            "unrated": "10.75"
+        },
+        "detail": {},
+        "title": "HotLive - Chơi game, kết bạn, xem livestream miễn phí",
+        "categories": [],
+        "Definition": "Lua dao"
+    }
+]
