@@ -9,7 +9,7 @@ const LANGS = [
     label: 'Viet Nam',
     value: 'vn',
     systemValue: enUS,
-    icon: 'https://votuenam.github.io/image-hosting/vn.png',
+    icon: '/image-hosting/vn.png',
   },
   // {
   //   label: 'German',

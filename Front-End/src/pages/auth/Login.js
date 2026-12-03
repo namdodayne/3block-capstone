@@ -100,7 +100,7 @@ export default function Login() {
             <Typography variant="h3" sx={{ px: 5, mt: 10, mb: 5 }}>
               Hi, Welcome Back
             </Typography>
-            <Image alt="login" src="https://votuenam.github.io/image-hosting/login.png" />
+            <Image alt="login" src="/image-hosting/login.png" />
           </SectionStyle>
         )}
 
@@ -124,7 +124,7 @@ export default function Login() {
                 <>
                   <Image
                     disabledEffect
-                    src={`https://votuenam.github.io/image-hosting/ic_jwt.png`}
+                    src={`/image-hosting/ic_jwt.png`}
                     sx={{ width: 32, height: 32 }}
                   />
                 </>

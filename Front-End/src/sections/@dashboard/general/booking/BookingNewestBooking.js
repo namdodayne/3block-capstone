@@ -20,31 +20,31 @@ import MyAvatar from '../../../../components/MyAvatar';
 // ----------------------------------------------------------------------
 // var MostUsers = [
 //   {
-//     // avatar: 'https://votuenam.github.io/image-hosting/AvatarMember/Avatar1.jpg',
+//     // avatar: '/image-hosting/AvatarMember/Avatar1.jpg',
 //     name: 'Team member 2',
 //     roomType: 'success',
 //     data: [50, 12, 3],
 //   },
 //   {
-//     avatar: 'https://votuenam.github.io/image-hosting/AvatarMember/Avatar2.jpg',
+//     avatar: '/image-hosting/AvatarMember/Avatar2.jpg',
 //     name: 'Team member 6',
 //     roomType: 'info',
 //     data: [20, 13, 90],
 //   },
 //   {
-//     avatar: 'https://votuenam.github.io/image-hosting/AvatarMember/Avatar3.jpg',
+//     avatar: '/image-hosting/AvatarMember/Avatar3.jpg',
 //     name: 'Team member 3',
 //     roomType: 'warning',
 //     data: [10, 100, 23],
 //   },
 //   {
-//     avatar: 'https://votuenam.github.io/image-hosting/AvatarMember/Avatar4.jpg',
+//     avatar: '/image-hosting/AvatarMember/Avatar4.jpg',
 //     name: 'Team member 5',
 //     roomType: 'info',
 //     data: [12, 23, 33],
 //   },
 //   {
-//     avatar: 'https://votuenam.github.io/image-hosting/AvatarMember/Avatar5.jpg',
+//     avatar: '/image-hosting/AvatarMember/Avatar5.jpg',
 //     name: 'Team member 1',
 //     roomType: 'warning',
 //     data: [33, 55, 1],

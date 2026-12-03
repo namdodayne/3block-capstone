@@ -33,24 +33,6 @@ export default function HomeDarkMode() {
   return (
     <RootStyle>
       <Container sx={{ position: 'relative' }}>
-        <Image
-          visibleByDefault
-          disabledEffect
-          alt="image shape"
-          src="https://minimal-assets-api.vercel.app/assets/images/home/shape.svg"
-          sx={{
-            top: 0,
-            right: 0,
-            bottom: 0,
-            width: 720,
-            height: 720,
-            opacity: 0.48,
-            my: 'auto',
-            position: 'absolute',
-            display: { xs: 'none', md: 'block' },
-          }}
-        />
-
         <Grid container spacing={5} direction="row-reverse" justifyContent="space-between">
           <Grid item xs={12} md={4}>
             <ContentStyle>
@@ -83,14 +65,14 @@ export default function HomeDarkMode() {
               <Image
                 disabledEffect
                 alt="light mode"
-                src="https://votuenam.github.io/image-hosting/background/darkMode3Block3.png"
+                src="/image-hosting/background/darkMode3Block3.png"
               />
             </MotionInView> */}
             <MotionInView threshold={0.5} variants={varFade().inDown} sx={{ top: 0, left: 0, position: 'absolute' }}>
               <Image
                 disabledEffect
                 alt="dark mode"
-                src="https://votuenam.github.io/image-hosting/background/darkMode3Block4.png"
+                src="/image-hosting/background/darkMode3Block4.png"
               />
             </MotionInView>
           </Grid>

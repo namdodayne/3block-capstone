@@ -86,7 +86,7 @@ export default function Register() {
             <Typography variant="h3" sx={{ px: 5, mt: 10, mb: 5 }}>
               Scan anythings with 3Block
             </Typography>
-            <Image alt="register" src="https://votuenam.github.io/image-hosting/register.png" />
+            <Image alt="register" src="/image-hosting/register.png" />
           </SectionStyle>
         )}
 
@@ -103,7 +103,7 @@ export default function Register() {
                 <>
                   <Image
                     disabledEffect
-                    src={`https://votuenam.github.io/image-hosting/ic_jwt.png`}
+                    src={`/image-hosting/ic_jwt.png`}
                     sx={{ width: 32, height: 32 }}
                   />
                 </>

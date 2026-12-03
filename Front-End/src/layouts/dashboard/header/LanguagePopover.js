@@ -37,7 +37,7 @@ export default function LanguagePopover() {
           ...(open && { bgcolor: 'action.selected' }),
         }}
       >
-        <Image disabledEffect src={'https://votuenam.github.io/image-hosting/vn.png'} alt={'Viet Nam'} />
+        <Image disabledEffect src={'/image-hosting/vn.png'} alt={'Viet Nam'} />
       </IconButtonAnimate>
 
       <MenuPopover

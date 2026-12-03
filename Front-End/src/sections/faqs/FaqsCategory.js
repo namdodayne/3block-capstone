@@ -10,32 +10,32 @@ import { MotionInView, varFade } from '../../components/animate';
 const CATEGORIES = [
   {
     label: 'Custom your URL Blocking',
-    icon: 'https://votuenam.github.io/image-hosting/faqs/custom.svg',
+    icon: '/image-hosting/faqs/custom.svg',
     href: '#',
   },
   {
     label: 'Easy operation ',
-    icon: 'https://votuenam.github.io/image-hosting/faqs/operation.svg',
+    icon: '/image-hosting/faqs/operation.svg',
     href: '#',
   },
   {
     label: 'Kids feature',
-    icon: 'https://votuenam.github.io/image-hosting/faqs/Kid.svg',
+    icon: '/image-hosting/faqs/Kid.svg',
     href: '#',
   },
   {
     label: 'Security and Convenience',
-    icon: 'https://votuenam.github.io/image-hosting/faqs/Agile.svg',
+    icon: '/image-hosting/faqs/Agile.svg',
     href: '#',
   },
   {
     label: 'Administrator Supporting',
-    icon: 'https://votuenam.github.io/image-hosting/faqs/support.svg',
+    icon: '/image-hosting/faqs/support.svg',
     href: '#',
   },
   {
     label: 'Guarantees and assurances',
-    icon: 'https://votuenam.github.io/image-hosting/faqs/asurranse.svg',
+    icon: '/image-hosting/faqs/asurranse.svg',
     href: '#',
   },
 ];

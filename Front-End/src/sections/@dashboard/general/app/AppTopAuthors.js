@@ -25,21 +25,21 @@ export default function AppTopAuthors({ asn, country, description, name }) {
   var displayAuthor = [
     {
       id: asn + '' + indexAuthor++,
-      avatar: 'https://votuenam.github.io/image-hosting/ans/name.png',
+      avatar: '/image-hosting/ans/name.png',
       favourite: 'Name',
       name: name,
       icon: 'logos:namecheap',
     },
     {
       id: asn + '' + indexAuthor++,
-      avatar: 'https://votuenam.github.io/image-hosting/ans/description.png',
+      avatar: '/image-hosting/ans/description.png',
       favourite: 'Description',
       name: description,
       icon: 'flat-color-icons:info',
     },
     {
       id: asn + '' + indexAuthor++,
-      avatar: 'https://votuenam.github.io/image-hosting/ans/image.png',
+      avatar: '/image-hosting/ans/image.png',
       favourite: 'Country',
       name: country,
       icon: 'emojione:cityscape-at-dusk',

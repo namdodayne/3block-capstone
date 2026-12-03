@@ -23,9 +23,9 @@ function getLogo(Engine) {
       return logo.logo();
     }
   } catch {
-    return 'https://votuenam.github.io/image-hosting/logoDetail/VirusTotal.svg';
+    return '/image-hosting/logoDetail/VirusTotal.svg';
   }
-  return 'https://votuenam.github.io/image-hosting/logoDetail/VirusTotal.svg';
+  return '/image-hosting/logoDetail/VirusTotal.svg';
 }
 function getLink(Engine) {
   const link = engineDetail.find((detail) => detail.Engine === Engine);

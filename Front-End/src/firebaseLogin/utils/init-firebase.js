@@ -11,6 +11,5 @@ const firebaseConfig = {
   measurementId: process.env.REACT_APP_FIREBASE_MEASUREMENT_ID,
 };
 
-const app = initializeApp(firebaseConfig);
-
-export const auth = getAuth(app);
+// Without a Firebase key (local runs) auth is null and Firebase login is disabled instead of crashing the app.
+export const auth = firebaseConfig.apiKey ? getAuth(initializeApp(firebaseConfig)) : null;

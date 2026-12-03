@@ -41,7 +41,7 @@ export default function HomeAdvertisement() {
             <Image
               visibleByDefault
               alt="rocket"
-              src="https://votuenam.github.io/image-hosting/HomeAdvertisement/Server_Host_Be.png"
+              src="/image-hosting/HomeAdvertisement/Server_Host_Be.png"
               disabledEffect
               sx={{ maxWidth: 460 }}
             />

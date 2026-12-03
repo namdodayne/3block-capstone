@@ -9,7 +9,7 @@ import { MotionContainer, TextAnimate, varFade } from '../../components/animate'
 const RootStyle = styled('div')(({ theme }) => ({
   backgroundSize: 'cover',
   backgroundImage:
-    'url(https://votuenam.github.io/image-hosting/background/overlay.svg), url(https://votuenam.github.io/image-hosting/background/hero_bg_lmht.png)',
+    'url(/image-hosting/background/overlay.svg), url(/image-hosting/background/hero_bg_lmht.png)',
   padding: theme.spacing(10, 0),
   [theme.breakpoints.up('md')]: {
     height: 560,

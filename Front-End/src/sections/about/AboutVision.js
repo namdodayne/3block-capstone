@@ -18,7 +18,7 @@ export default function AboutVision() {
         }}
       >
         <Image
-          src="https://votuenam.github.io/image-hosting/background/visionVintect.png"
+          src="/image-hosting/background/visionVintect.png"
           alt="about-vision"
           effect="black-and-white"
         />

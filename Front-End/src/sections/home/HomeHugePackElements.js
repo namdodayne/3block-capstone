@@ -160,10 +160,10 @@ export default function HomeHugePackElements() {
                   <Image
                     disabledEffect
                     alt={`screen ${index + 1}`}
-                    src={`https://votuenam.github.io/image-hosting/INTERFACE_MAIN_FEATURE/Long${index + 1}${
+                    src={`/image-hosting/INTERFACE_MAIN_FEATURE/Long${index + 1}${
                       isLight ? 'light' : 'dark'
                     }2.png`}
-                    // src={`https://votuenam.github.io/image-hosting/INTERFACE_MAIN_FEATURE/malwareWebsite_${
+                    // src={`/image-hosting/INTERFACE_MAIN_FEATURE/malwareWebsite_${
                     //   isLight ? 'light' : 'dark'
                     // }_${index + 1}.png`}
                   />

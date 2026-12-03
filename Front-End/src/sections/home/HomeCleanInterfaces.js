@@ -8,7 +8,7 @@ import { MotionInView, varFade } from '../../components/animate';
 // ----------------------------------------------------------------------
 
 const IMG = [...Array(10)].map(
-  (_, index) => `https://votuenam.github.io/image-hosting/CleanInterface/clean-${index + 1}.png`
+  (_, index) => `/image-hosting/CleanInterface/clean-${index + 1}.png`
 );
 
 const RootStyle = styled('div')(({ theme }) => ({
@@ -75,7 +75,7 @@ export default function HomeCleanInterfaces() {
                 disabledEffect
                 visibleByDefault
                 alt={`clean-${index + 1}`}
-                src={`https://votuenam.github.io/image-hosting/CleanInterface/clean-${isLight ? 'light' : 'dark'}-${
+                src={`/image-hosting/CleanInterface/clean-${isLight ? 'light' : 'dark'}-${
                   index + 1
                 }.png`}
               />

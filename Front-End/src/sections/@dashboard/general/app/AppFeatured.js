@@ -23,7 +23,7 @@ const OverlayStyle = styled('div')(({ theme }) => ({
 }));
 
 // ----------------------------------------------------------------------
-const URL = 'https://votuenam.github.io/image-hosting/';
+const URL = '/image-hosting/';
 export default function AppFeatured({ country, city, server, ip, asn, asnname }) {
   const image = [`${URL}AppFeatured/City.jpg`, `${URL}AppFeatured/server.jpg`, `${URL}AppFeatured/asn.jpg`];
   const _appFeatured = [...Array(3)].map((_, index) => ({

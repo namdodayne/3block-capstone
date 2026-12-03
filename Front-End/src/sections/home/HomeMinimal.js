@@ -9,19 +9,19 @@ import { MotionInView, varFade } from '../../components/animate';
 
 const CARDS = [
   {
-    icon: 'https://votuenam.github.io/image-hosting/features/AnalysisIcon.svg',
+    icon: '/image-hosting/features/AnalysisIcon.svg',
     title: 'Analysis URL',
     description:
       'We provide a solution that scans, analyzes the URL, and then returns results that include the malicious level, information of the website. Also check the URL is adult content or not.',
   },
   {
-    icon: 'https://votuenam.github.io/image-hosting/features/CodeIcon.svg',
+    icon: '/image-hosting/features/CodeIcon.svg',
     title: 'Chrome Extension',
     description:
       'Easy to configure and use extensive features, giving you the best protection when visiting suspicious websites.',
   },
   {
-    icon: 'https://votuenam.github.io/image-hosting/features/ChildrenIcon_to.svg',
+    icon: '/image-hosting/features/ChildrenIcon_to.svg',
     title: 'Children Protection',
     description:
       'Protect children from harmful and adult content on the web browsing environment. And provide proactive management solutions for parents.',

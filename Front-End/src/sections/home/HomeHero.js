@@ -69,13 +69,13 @@ export default function HomeHero() {
       <RootStyle>
         <HeroOverlayStyle
           alt="overlay"
-          src="https://votuenam.github.io/image-hosting/background/overlay.svg"
+          src="/image-hosting/background/overlay.svg"
           variants={varFade().in}
         />
 
         <HeroImgStyle
           alt="hero"
-          src={'https://votuenam.github.io/image-hosting/background/testHero5.png'}
+          src={'/image-hosting/background/testHero5.png'}
           // src="https://minimal-assets-api.vercel.app/assets/images/home/hero.png"
           variants={varFade().inUp}
         />
@@ -202,7 +202,7 @@ export default function HomeHero() {
                   <m.img
                     key={resource}
                     variants={varFade().inRight}
-                    src={`https://votuenam.github.io/image-hosting/logoIcon/${resource}.svg`}
+                    src={`/image-hosting/logoIcon/${resource}.svg`}
                   />
                 ))}
               </Stack>

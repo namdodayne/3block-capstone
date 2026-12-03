@@ -1,4 +1,4 @@
-const githubLinkLogo = 'https://votuenam.github.io/image-hosting/logoDetail/';
+const githubLinkLogo = '/image-hosting/logoDetail/';
 export const engineDetail = [
   {
     Engine: '0xSI_f33d',

@@ -144,7 +144,7 @@ export default function HomeColorPresets() {
               <Image
                 disabledEffect
                 alt="screen"
-                src={`https://votuenam.github.io/image-hosting/theme-color/screen-default.png`}
+                src={`/image-hosting/theme-color/screen-default.png`}
               />
             </MotionInView>
           </Box>

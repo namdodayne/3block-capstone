@@ -151,9 +151,9 @@ export default function BankingInviteFriends({
         disabledEffect
         src={(function () {
           if (url === 'Please enter domain you suspect has 18+ content') {
-            return 'https://votuenam.github.io/image-hosting/BackGroud3block18.png';
+            return '/image-hosting/BackGroud3block18.png';
           } else {
-            return 'https://votuenam.github.io/image-hosting/BackGroud3Block' + virusTotal + '.png';
+            return '/image-hosting/BackGroud3Block' + virusTotal + '.png';
           }
         })()}
         // src="https://minimal-assets-api.vercel.app/assets/illustrations/illustration_invite.png"

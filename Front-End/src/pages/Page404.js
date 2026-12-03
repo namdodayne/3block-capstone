@@ -41,7 +41,7 @@ export default function Page404() {
                 visibleByDefault
                 disabledEffect
                 alt="image shape"
-                src="https://votuenam.github.io/image-hosting/404.png"
+                src="/image-hosting/404.png"
               />
               {/* <PageNotFoundIllustration sx={{ height: 260, my: { xs: 5, sm: 10 } }} /> */}
             </m.div>

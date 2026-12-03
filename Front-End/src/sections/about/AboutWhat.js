@@ -43,7 +43,7 @@ export default function AboutWhat() {
                 <Grid item xs={6}>
                   <MotionInView variants={varFade().inUp}>
                     <Image
-                      src="https://votuenam.github.io/image-hosting/background/sheild.webp"
+                      src="/image-hosting/background/sheild.webp"
                       ratio="3/4"
                       sx={{
                         borderRadius: 2,
@@ -55,7 +55,7 @@ export default function AboutWhat() {
                 <Grid item xs={6}>
                   <MotionInView variants={varFade().inUp}>
                     <Image
-                      src="https://votuenam.github.io/image-hosting/background/search.jpg"
+                      src="/image-hosting/background/search.jpg"
                       ratio="1/1"
                       sx={{ borderRadius: 2 }}
                     />

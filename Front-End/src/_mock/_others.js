@@ -14,7 +14,7 @@ export const _carouselsMembers = [...Array(5)].map((_, index) => ({
   id: _mock.id(index),
   name: _mock.name.fullName(index),
   role: _mock.role(index),
-  avatar: `https://votuenam.github.io/image-hosting/AvatarMember/Avatar${index + 1}.jpg`,
+  avatar: `/image-hosting/AvatarMember/Avatar${index + 1}.jpg`,
 }));
 
 // ----------------------------------------------------------------------
